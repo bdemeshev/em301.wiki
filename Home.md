@@ -50,4 +50,4 @@
 Прочие книжки (можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
 
 #### Лицензия
-Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc/3.0/deed.ru)
+Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
