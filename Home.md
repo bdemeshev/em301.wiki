@@ -42,6 +42,7 @@
 * Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
 * [Cookbook for R](http://wiki.stdout.org/rcookbook/)
 * Patrick Burns, [The R inferno](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf), Книжка с картинками Ботичелли!
+* [Introduction to R](http://cran.r-project.org/doc/manuals/R-intro.pdf), Введение с официального сайта
 
 #### Отдельные приёмы в R
 * Анализируем Twitter при помощи R, [хабр](http://habrahabr.ru/post/140093/)
