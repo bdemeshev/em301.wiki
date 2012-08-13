@@ -37,6 +37,14 @@
 #### Эконометрика
 
 
+###№ Форумы, где спросить совет...
+* [stats.stackexchange.com](http://stats.stackexchange.com) - по статистике
+* [maths.stackexchange.com](http://maths.stackexchange.com) - по студенческой математике
+* [stackoverflow.com](http://stackoverflow.com) - по программированию
+* [tex.stackexchange.com](http://tex.stackexchange.com) - по Теху
+ 
+
+
 #### Книжки по R
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
 * Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
