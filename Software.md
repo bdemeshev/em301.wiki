@@ -65,6 +65,7 @@ Web сервисы:
 * [stackoverflow.com](http://stackoverflow.com) - форум по программированию
 * [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
 * [tex.stackexchange.com](http://tex.stackexchange.com) - форум по Теху
+* [bit.ly](https://bitly.com/) - один из сервисов сокращения ссылок
 
 
  
