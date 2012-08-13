@@ -23,7 +23,7 @@
     * XML - working with xml
     * rjags - интеграция R с JAGS
 * [JAGS](http://mcmc-jags.sourceforge.net/) - реализация алгоритма Гиббса
-* [Texlive](http://www.tug.org/texlive/), ничего лучше Latex для вёрстки математических документов в природе не существует!
+* [Texlive](http://www.tug.org/texlive/), обязательно выбирать full-scheme при инсталляции! Latex - это самое лучшее для вёрстки математических документов!
 * [Texmaker](http://www.xm1math.net/texmaker/), удобная графическая оболочка для Latex 
 * Python, самый перспективный для научных целей язык программирования общего назначения.
 После установки Python имеет смысл поставить дополнительные пакеты:
