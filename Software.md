@@ -13,6 +13,14 @@
     * vcd - мозаичный графики для таблиц сопряженности
     * ggplot2 - улучшенные графики
     * knitr - грамотное программирование (комбинирование R и Latex, R и markdown, ...)
+    * plyr - data manipulation
+    * RODBC, RMySQL - working with databases 
+    * sqldf - working with databases
+    * lattice - graphics
+    * zoo - time series
+    * Hmisc/rms - всякая мелочь
+    * Rcurl - working with web pages
+    * XML - working with xml
 * [Texlive](http://www.tug.org/texlive/), ничего лучше Latex для вёрстки математических документов в природе не существует!
 * [Texmaker](http://www.xm1math.net/texmaker/), удобная графическая оболочка для Latex 
 * Python, самый перспективный для научных целей язык программирования общего назначения.
