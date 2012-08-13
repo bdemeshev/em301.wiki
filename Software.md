@@ -21,6 +21,8 @@
     * Hmisc/rms - всякая мелочь
     * Rcurl - working with web pages
     * XML - working with xml
+    * rjags - интеграция R с JAGS
+* [JAGS](http://mcmc-jags.sourceforge.net/) - реализация алгоритма Гиббса
 * [Texlive](http://www.tug.org/texlive/), ничего лучше Latex для вёрстки математических документов в природе не существует!
 * [Texmaker](http://www.xm1math.net/texmaker/), удобная графическая оболочка для Latex 
 * Python, самый перспективный для научных целей язык программирования общего назначения.
@@ -31,6 +33,7 @@
     * matplotlib.pyplot - графика
     * statsmodels.api - оценка статистических моделей
     * pandas - работа с массивами данных
+    * pymc - алгоритмы MCMC на питоне
     * [pweave](http://mpastell.com/pweave/) - комбинирование Latex и Python
 * [Sage](http://www.sagemath.org/) - комбинация всех открытых математических пакетов под python
 * Динамические системы контроля версий. Два лидера, git и mercurial. Можно выбрать любую.
