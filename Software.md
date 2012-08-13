@@ -4,7 +4,7 @@
 
 Для курса EM301 нужны: Gretl, R, R-studio, Texlive, Texmaker, 
  
-Список:
+### Soft
 
 * [Gretl](http://gretl.sourceforge.net/), программа для эконометрических расчётов с графическим интерфейсом, есть встроенный язык программирования hansl
 * [R project](http://www.r-project.org/), язык программирования ориентированный на статистику, эконометрику и т.д.
@@ -46,7 +46,7 @@
 
 
 
-Советы по установке:
+### Примечания по установке:
 
 Пакеты в R ставятся просто:
 * Убеждаемся, что есть Интернет
@@ -56,16 +56,9 @@
 В линуксе для установки пакетов лучше запускать R с правами администратора, `sudo R`
 
 
-
 ### Web сервисы:
 * [dropbox.com](http://dropbox.com) - синхронизирует одну папку с интернет-хранилищем
 * [drive.google.com](http://drive.google.com) - хранилище файлов и совместный доступ к документам
 * [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
 * [bit.ly](https://bitly.com/) - один из сервисов сокращения ссылок
 
-### Форумы:
-* [stats.stackexchange.com](http://stats.stackexchange.com) - форум по статистике
-* [maths.stackexchange.com](http://maths.stackexchange.com) - форум по студенческой математике
-* [stackoverflow.com](http://stackoverflow.com) - форум по программированию
-* [tex.stackexchange.com](http://tex.stackexchange.com) - форум по Теху
- 
