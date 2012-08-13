@@ -37,7 +37,7 @@
 * , графическая оболочка к системе контроля версий
 * [Geogebra](http://www.geogebra.org/cms/), динамические графики, геометрия
 * [Gnumeric](http://projects.gnome.org/gnumeric/) - электронная таблица: быстро, простой интерфейс, бесплатно, больше статистических функций
-
+* [Lyx](http://www.lyx.org/) - редактор текстов с латехом за кадром
 
 
 
@@ -61,6 +61,7 @@ Web сервисы:
 * [maths.stackexchange.com](http://maths.stackexchange.com) - форум по студенческой математике
 * [stackoverflow.com](http://stackoverflow.com) - форум по программированию
 * [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
+* [tex.stackexchange.com]()http://tex.stackexchange.com) - форум по Теху
 
 
  
