@@ -35,10 +35,9 @@
 
 
 Открытые источники по R:
-* Patrick Burns, The R inferno, [pdf](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf)
-Книжка с картинками Ботичелли!
-* Farnsworth, Econometrics in R, [pdf](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
+* Patrick Burns, [The R inferno](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf), Книжка с картинками Ботичелли!
+* Rob Kabacoff, [Quick R](http://www.statmethods.net/)
+* Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
 * Анализируем Twitter при помощи R, [хабр](http://habrahabr.ru/post/140093/)
 
 Прочие книжки (можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
-
