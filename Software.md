@@ -61,7 +61,7 @@ Web сервисы:
 * [maths.stackexchange.com](http://maths.stackexchange.com) - форум по студенческой математике
 * [stackoverflow.com](http://stackoverflow.com) - форум по программированию
 * [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
-* [tex.stackexchange.com]()http://tex.stackexchange.com) - форум по Теху
+* [tex.stackexchange.com](http://tex.stackexchange.com) - форум по Теху
 
 
  
