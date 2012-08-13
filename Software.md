@@ -57,15 +57,15 @@
 
 
 
-Web сервисы:
+### Web сервисы:
 * [dropbox.com](http://dropbox.com) - синхронизирует одну папку с интернет-хранилищем
 * [drive.google.com](http://drive.google.com) - хранилище файлов и совместный доступ к документам
+* [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
+* [bit.ly](https://bitly.com/) - один из сервисов сокращения ссылок
+
+### Форумы:
 * [stats.stackexchange.com](http://stats.stackexchange.com) - форум по статистике
 * [maths.stackexchange.com](http://maths.stackexchange.com) - форум по студенческой математике
 * [stackoverflow.com](http://stackoverflow.com) - форум по программированию
-* [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
 * [tex.stackexchange.com](http://tex.stackexchange.com) - форум по Теху
-* [bit.ly](https://bitly.com/) - один из сервисов сокращения ссылок
-
-
  
