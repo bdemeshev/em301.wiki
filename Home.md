@@ -27,9 +27,9 @@
 * Douglas Adams, Hitchhiker's guide to the galaxy
 
 #### Конспекты вышкинского курса:
-* Заметки Ивана Назарова
-* Конспект лекции Г.Г. Канторовича (конспектировал Андрей Костырка)
-* Конспект семинаров А.А. Мамонтова (конспектировал Андрей Костырка)
+* [Заметки Ивана Назарова](https://github.com/bdemeshev/em301/blob/master/hse_notes/nazarov,%20emetrix-summary.pdf?raw=true)
+* [Конспект Андрея Костырки лекций Г.Г. Канторовича](https://github.com/bdemeshev/em301/blob/master/hse_notes/kantorovich,%20lectures%20by%20kostyrka.pdf?raw=true)
+* [Конспект Андрея Костырки семинаров А.А. Мамонтова](https://github.com/bdemeshev/em301/blob/master/hse_notes/mamontov,%20seminars%20by%20kostyrka.pdf?raw=true)
 
 
 #### Эконометрика
