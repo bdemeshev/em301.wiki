@@ -55,12 +55,12 @@
 
 
 Web сервисы:
-* [dropbox.com](dropbox.com) - синхронизирует одну папку с интернет-хранилищем
-* [drive.google.com](drive.google.com) - хранилище файлов и совместный доступ к документам
-* [stats.stackexchange.com](stats.stackexchange.com) - форум по статистике
-* [maths.stackexchange.com](maths.stackexchange.com) - форум по студенческой математике
-* [stackoverflow.com](stackoverflow.com) - форум по программированию
-* [pastebin.com](pastebin.com) - быстро копируем текст в интернет
+* [dropbox.com](http://dropbox.com) - синхронизирует одну папку с интернет-хранилищем
+* [drive.google.com](http://drive.google.com) - хранилище файлов и совместный доступ к документам
+* [stats.stackexchange.com](http://stats.stackexchange.com) - форум по статистике
+* [maths.stackexchange.com](http://maths.stackexchange.com) - форум по студенческой математике
+* [stackoverflow.com](http://stackoverflow.com) - форум по программированию
+* [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
 
 
  
