@@ -31,14 +31,14 @@
     * matplotlib.pyplot - графика
     * statsmodels.api - оценка статистических моделей
     * pandas - работа с массивами данных
-    * pweave - комбинирование Latex и Python
+    * [pweave](http://mpastell.com/pweave/) - комбинирование Latex и Python
 * [Sage](http://www.sagemath.org/) - комбинация всех открытых математических пакетов под python
 * Динамические системы контроля версий. Два лидера, git и mercurial. Можно выбрать любую.
 * , графическая оболочка к системе контроля версий
 * [Geogebra](http://www.geogebra.org/cms/), динамические графики, геометрия
 * [Gnumeric](http://projects.gnome.org/gnumeric/) - электронная таблица: быстро, простой интерфейс, бесплатно, больше статистических функций
 * [Lyx](http://www.lyx.org/) - редактор текстов с латехом за кадром
-
+* [Pandoc](http://johnmacfarlane.net/pandoc/) - преобразование документов между разными форматами (latex, html, md, ReST, ...)
 
 
 
