@@ -34,10 +34,15 @@
 * Douglas Adams, Hitchhiker's guide to the galaxy
 
 
-Открытые источники по R:
+#### Эконометрика
+
+
+#### Книжки по R
 * Patrick Burns, [The R inferno](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf), Книжка с картинками Ботичелли!
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
 * Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
+* [Cookbook for R](http://wiki.stdout.org/rcookbook/)
+#### Отдельные приёмы в R
 * Анализируем Twitter при помощи R, [хабр](http://habrahabr.ru/post/140093/)
 
 Прочие книжки (можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
