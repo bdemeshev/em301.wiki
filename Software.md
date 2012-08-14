@@ -42,7 +42,8 @@
 * [Gnumeric](http://projects.gnome.org/gnumeric/) - электронная таблица: быстро, простой интерфейс, бесплатно, больше статистических функций
 * [Lyx](http://www.lyx.org/) - редактор текстов с латехом за кадром
 * [Pandoc](http://johnmacfarlane.net/pandoc/) - преобразование документов между разными форматами (latex, html, md, ReST, ...)
-
+* [Octave](http://www.gnu.org/software/octave/) - бесплатная замена matlab. Не рекомендую matlab вообще, но может кому пригодится
+* [Jmulti](http://www.jmulti.de/) - ещё одна open-source программа для анализа временных рядов, но она давно не обновлялась
 
 
 
@@ -61,4 +62,3 @@
 * [drive.google.com](http://drive.google.com) - хранилище файлов и совместный доступ к документам
 * [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
 * [bit.ly](https://bitly.com/) - один из сервисов сокращения ссылок
-
