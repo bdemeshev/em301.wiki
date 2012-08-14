@@ -33,7 +33,8 @@
 
 
 #### Эконометрика
-
+* Michael Creel, [Econometric lecture notes](http://econpapers.repec.org/paper/aubautbar/575.03.htm), open-source, graduate level
+* 
 
 #### Форумы, где спросить совет...
 * [stats.stackexchange.com](http://stats.stackexchange.com) - по статистике
