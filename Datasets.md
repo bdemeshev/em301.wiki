@@ -6,7 +6,7 @@
 
 Маленькие наборы данных копируются в данный репозиторий. 
 
-* Выборы: [дума-2011](/bdemeshev/em301/raw/master/datasets/datasets/p2011.zip), [президент-2012](/bdemeshev/em301/raw/master/datasets/datasets/p2012.zip), [source](http://kartaitogov.ru/)
+* Выборы: [дума-2011](/bdemeshev/em301/raw/master/datasets/p2011.zip), [президент-2012](/bdemeshev/em301/raw/master/datasets/p2012.zip), [source](http://kartaitogov.ru/)
 * Титаник
 * Бриллианты
 * Медали на Олимпийских Играх
