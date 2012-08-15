@@ -49,8 +49,14 @@
 * Patrick Burns, [The R inferno](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf), Книжка с картинками Ботичелли!
 * [Introduction to R](http://cran.r-project.org/doc/manuals/R-intro.pdf), Введение с официального сайта
 
-#### Отдельные приёмы в R
+#### Отдельные аспекты R
 * Анализируем Twitter при помощи R, [хабр](http://habrahabr.ru/post/140093/)
+* [Beanplot](http://www.jstatsoft.org/v28/c01/paper): A Boxplot Alternative for Visual Comparison of Distributions. Кстати, он и в питоновских statsmodels [есть](http://statsmodels.sourceforge.net/devel/generated/statsmodels.graphics.boxplots.beanplot.html).
+* [MLE in R](http://www.stat.umn.edu/geyer/5931/mle/mle.pdf). Хорошие мелочи. Функцию называть mlog, чтобы подчеркнуть, что это минус функция правдоподобия. Чтобы это было видно в ней самой она должна оканчиватся на что-то типа:
+```
+logl = tra-ta-ta
+return(-logl)
+``` 
 
 Прочие книжки (можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
 
