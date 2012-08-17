@@ -60,5 +60,5 @@
 ### Web сервисы:
 * [dropbox.com](http://dropbox.com) - синхронизирует одну папку с интернет-хранилищем
 * [drive.google.com](http://drive.google.com) - хранилище файлов и совместный доступ к документам
-* [pastebin.com](http://pastebin.com) - быстро копируем текст в интернет
+* [gist.github.com/](https://gist.github.com/) - быстро копируем текст в интернет
 * [bit.ly](https://bitly.com/) - один из сервисов сокращения ссылок
