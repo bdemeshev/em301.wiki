@@ -36,8 +36,8 @@
     * pymc - алгоритмы MCMC на питоне
     * [pweave](http://mpastell.com/pweave/) - комбинирование Latex и Python
 * [Sage](http://www.sagemath.org/) - комбинация всех открытых математических пакетов под python
-* Динамические системы контроля версий. Два лидера, git и mercurial. Можно выбрать любую.
-* , графическая оболочка к системе контроля версий
+* [git](http://git-scm.com/) и [mercurial](http://mercurial.selenic.com/) - лучшие динамические системы контроля версий. Можно выбрать любую.
+* [smartgit](http://www.syntevo.com/smartgit/index.html), - одна из графических оболочек к системе контроля версий
 * [Geogebra](http://www.geogebra.org/cms/), динамические графики, геометрия
 * [Gnumeric](http://projects.gnome.org/gnumeric/) - электронная таблица: быстро, простой интерфейс, бесплатно, больше статистических функций
 * [Lyx](http://www.lyx.org/) - редактор текстов с латехом за кадром
