@@ -55,6 +55,10 @@
 * [Beanplot](http://www.jstatsoft.org/v28/c01/paper): A Boxplot Alternative for Visual Comparison of Distributions. Кстати, он и в питоновских statsmodels есть[.](http://statsmodels.sourceforge.net/devel/generated/statsmodels.graphics.boxplots.beanplot.html).
 * [MLE in R](http://www.stat.umn.edu/geyer/5931/mle/mle.pdf): метод максимального правдоподобия
 
+### Для тех, кто хочет сбежать из буржуйский пакетов на Свободу R:
+* [Matlab/R Reference](http://www.math.umaine.edu/~hiebeler/comp/matlabR.pdf), David Hiebeler: соответствие команд R и matlab. 
+* [Exploring data, R-Stata](http://dss.princeton.edu/training/RStata.pdf): загрузка и первичный анализ данных, соответствие команд в R и Stata   
+
 Прочие книжки (можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
 
 ## Лицензия
