@@ -17,9 +17,10 @@
 * Социальные сети
 * Аукционы
 * Цены на квартиры
-* RLMS
+* [RLMS](http://www.cpc.unc.edu/projects/rlms-hse/)
 * Сумма джек-пота и объем продаж лотерейных билетов
 * Извержения гейзера Faithful: [txt](/bdemeshev/em301/raw/master/datasets/faithful_2011.txt), [source](http://www.geyserstudy.org/geyser.aspx?pGeyserNo=OLDFAITHFUL), [about geyser](http://en.wikipedia.org/wiki/Old_Faithful) 
+* Исследования школьного образования: [PISA](http://www.oecd.org/pisa/pisaproducts/), [NELS](), [TIMS и PIRLS](http://timss.bc.edu/)
 
 Неплохо бы:
 сам набор данных, откуда взят, программа для вытягивания набора из интернета, файл с описанием переменных
