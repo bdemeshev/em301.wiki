@@ -38,6 +38,7 @@
 * LASSO, ridge regression
 * R: lasso, ridge regression
 * bayesian view of lasso
+[Stat992, lasso](http://www.stat.wisc.edu/~shao/stat992/pres1-1.pdf)
 
 Семинар 10.
 * Гетероскедастичность
@@ -121,5 +122,4 @@
 Семинар 32.
 
 Семинар 33.
-
 
