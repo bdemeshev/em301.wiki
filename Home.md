@@ -14,7 +14,7 @@
 Семинар 2. 
 
 
-Свалка черновых [идей]().
+Свалка черновых [идей](/blob/master/working_plans.txt).
 ## Литература и ссылки
 
 * [Официальная программа](http://www.hse.ru/edu/courses/34461507.html) курса
@@ -60,7 +60,11 @@
 * [Matlab/R Reference](http://www.math.umaine.edu/~hiebeler/comp/matlabR.pdf), David Hiebeler: соответствие команд R и matlab. 
 * [Exploring data, R-Stata](http://dss.princeton.edu/training/RStata.pdf): загрузка и первичный анализ данных, соответствие команд в R и Stata   
 
-Прочие книжки (можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
+### Прочие книжки
+
+(можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
+* Freedman, Statistical models
+
 
 ## Лицензия
 Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
