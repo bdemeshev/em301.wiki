@@ -14,7 +14,7 @@
 Семинар 2. 
 
 
-Свалка черновых [идей](/blob/master/working_plans.txt).
+Свалка черновых [идей](blob/master/working_plans.txt).
 ## Литература и ссылки
 
 * [Официальная программа](http://www.hse.ru/edu/courses/34461507.html) курса
