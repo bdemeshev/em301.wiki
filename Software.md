@@ -22,7 +22,8 @@
     * Rcurl - working with web pages
     * XML - working with xml
     * rjags - интеграция R с JAGS
-* [JAGS](http://mcmc-jags.sourceforge.net/) - реализация алгоритма Гиббса
+* [JAGS](http://mcmc-jags.sourceforge.net/) - реализация алгоритма Гиббса c R-подобных синтаксисом
+* [STAN](http://mc-stan.org/) - аналог JAGS для моделей с большой размерностью, реализация алгоритма Гиббса с C-подобным синтаксисом
 * [Texlive](http://www.tug.org/texlive/), обязательно выбирать full-scheme при инсталляции! Latex - это самое лучшее для вёрстки математических документов!
 * [Texmaker](http://www.xm1math.net/texmaker/), удобная графическая оболочка для Latex 
 * [Python](http://www.python.org/), самый перспективный для научных целей язык программирования общего назначения.
