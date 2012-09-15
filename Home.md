@@ -89,7 +89,7 @@
 * Freedman, Statistical models
 
 ### Разное
-* [Гимн-памятка](raw/master/hymn_reminder_econometrix.txt) эконометристу
+* [Гимн-памятка](raw/master/hymn_reminder_econometrix.txt) эконометристу (коллектив авторов)
 
 
 ## Лицензия
