@@ -32,6 +32,11 @@
 
 ### Семинар 2
 
+
+Материалы к семинарам:
+* [Заметки](raw/master/em301_theory.pdf)
+* [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf)
+
 ## Литература и ссылки
 
 * [Официальная программа](http://www.hse.ru/edu/courses/34461507.html) курса
@@ -82,6 +87,9 @@
 
 (можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
 * Freedman, Statistical models
+
+### Разное
+* [Гимн-памятка](raw/master/hymn_reminder_econometrix.txt) эконометристу
 
 
 ## Лицензия
