@@ -8,12 +8,24 @@
 * [Наборы данных](wiki/Datasets)
 * [Используемый софт](wiki/Software)
 * [Черновой R блокнот](http://rpubs.com/boris_demeshev/1180): это мой черновик. Здесь я записываю тот код, который может оказаться полезным в этом курсе. Он может работать или не работать. Может из этого получится книжка, а может и не книжка... Rpubs - это новый проект, поэтому там много косяков...
+* Про [R](https://github.com/bdemeshev/em301/wiki/R), [LaTeX](https://github.com/bdemeshev/pr201/wiki/latex_examples) и [python](https://github.com/bdemeshev/em301/wiki/python)
 
 ## Логи семинаров и заметки к ним 
 
 ### Материалы ко всем семинарам:
 * [Заметки](raw/master/em301_theory.pdf)
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf)
+
+### Семинар 3, 27.09.12.
+* Спроецируйте вектор $(y_1, y_2, \ldots, y_n)$ на вектор $\vec{1}=(1, 1, 1, \ldots, 1)$.
+* Картинка
+* Вывод формулы $\hat{\beta}=(X'X)X'y$
+* На картинке найдите все прямоугольные треугольники и сформулируйте теоремы Пифагора
+* Геометрический смысл $sCorr(y,\hat{y})$.
+
+Домашнее задание:
+* Научиться воспроизводить картинку 
+* Почему спроецировать $y$ сразу на $\vec{1}$, это то же самое, что спроецировать $\hat{y}$ на $\vec{1}$?
 
 ### Семинар 2, 20.09.12. [Пролетарий, на коня!](http://calendarik.com/event/v-1919-godu-byl-vydvinut-lozung-%E2%80%9Cproletarii-na-konya%E2%80%9D)
 [Контрольная работа](raw/master/kr_01/em301_kr01.pdf)
@@ -72,23 +84,6 @@
 * [tex.stackexchange.com](http://tex.stackexchange.com) - по Теху
  
 
-
-### Книжки по R, free
-* Rob Kabacoff, [Quick R](http://www.statmethods.net/)
-* Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
-* [Cookbook for R](http://wiki.stdout.org/rcookbook/)
-* Patrick Burns, [The R inferno](http://www.burns-stat.com/pages/Tutor/R_inferno.pdf), Книжка с картинками Ботичелли!
-* [Introduction to R](http://cran.r-project.org/doc/manuals/R-intro.pdf), Введение с официального сайта
-
-### Отдельные аспекты R
-* Анализируем Twitter при помощи R, [хабр](http://habrahabr.ru/post/140093/)
-* [Beanplot](http://www.jstatsoft.org/v28/c01/paper): A Boxplot Alternative for Visual Comparison of Distributions. Кстати, он и в питоновских statsmodels есть[.](http://statsmodels.sourceforge.net/devel/generated/statsmodels.graphics.boxplots.beanplot.html).
-* [MLE in R](http://www.stat.umn.edu/geyer/5931/mle/mle.pdf): метод максимального правдоподобия
-* [Google R style guide](http://google-styleguide.googlecode.com/svn/trunk/google-r-style.html) - руководство по оформлению кода на R от Гугла
-
-### Для тех, кто хочет сбежать из буржуйский пакетов на Свободу R:
-* [Matlab/R Reference](http://www.math.umaine.edu/~hiebeler/comp/matlabR.pdf), David Hiebeler: соответствие команд R и matlab. 
-* [Exploring data, R-Stata](http://dss.princeton.edu/training/RStata.pdf): загрузка и первичный анализ данных, соответствие команд в R и Stata   
 
 ### Прочие книжки
 
