@@ -15,7 +15,7 @@
 
 ### Отдельные аспекты R
 * Анализируем Twitter при помощи R, [хабр](http://habrahabr.ru/post/140093/)
-* [Beanplot](http://www.jstatsoft.org/v28/c01/paper): A Boxplot Alternative for Visual Comparison of Distributions. Кстати, он и в питоновских statsmodels есть[.](http://statsmodels.sourceforge.net/devel/generated/statsmodels.graphics.boxplots.beanplot.html).
+* [Beanplot](http://www.jstatsoft.org/v28/c01/paper): A Boxplot Alternative for Visual Comparison of Distributions.
 * [MLE in R](http://www.stat.umn.edu/geyer/5931/mle/mle.pdf): метод максимального правдоподобия
 * [Google R style guide](http://google-styleguide.googlecode.com/svn/trunk/google-r-style.html) - руководство по оформлению кода на R от Гугла
 
