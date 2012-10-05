@@ -24,9 +24,9 @@
 * построение регрессии
 
 Приложения:
-* Файл R с текстом семинара
+* Файл [R с текстом семинара](https://github.com/bdemeshev/em301/raw/master/em301_cs01.R)
 * Отдельная страничка по [языку R](https://github.com/bdemeshev/em301/wiki/R)
-* За...
+
 
 Домашнее задание:
 * Скачайте файл [с оценками по теории вероятностей](https://github.com/bdemeshev/em301/raw/master/datasets/tvims2012_data.csv) и [описанием переменных](https://github.com/bdemeshev/em301/raw/master/datasets/tvims2012_data_description.txt).
