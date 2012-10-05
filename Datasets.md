@@ -6,6 +6,7 @@
 
 Маленькие наборы данных копируются в данный репозиторий. 
 
+* Оценки студентов по теории вероятностей. Цель: спрогнозировать результат второй контрольной имея данные проверки задач первой. [Файл с данными](https://github.com/bdemeshev/em301/raw/master/datasets/tvims2012_data.csv), [описание](https://github.com/bdemeshev/em301/raw/master/datasets/tvims2012_data_description.txt), [соответствие имени и пола](https://github.com/bdemeshev/em301/raw/master/datasets/names_sex.csv).
 * Выборы: [дума-2011](/bdemeshev/em301/raw/master/datasets/p2011.zip), [президент-2012](/bdemeshev/em301/raw/master/datasets/p2012.zip), [source](http://kartaitogov.ru/)
 * Титаник
 * Бриллианты
