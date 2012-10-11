@@ -21,20 +21,33 @@
 * Регрессия с качественной переменной
 
 Домашнее задание
-* Установите дополнительный пакет knitr к R. Пакет knitr позволяет комбинировать latex и R. Для этого
+1. Установите дополнительный пакет knitr к R. Пакет knitr позволяет комбинировать latex и R. Для этого
+
 1.1. Запускаем R-studio
-2. Выбираем Tools-Install packages
-3. Пишем название пакета "knitr"
-4. При инсталляции выбираем любое зеркало
-* Настройте R-studio на использование пакета knitr
-1. Выбираем Tools-Options, вкладка Sweave
-2. В графе "Weave Rnw files using:" выбираем knitr (а не Sweave)
-* Проверьте, что всё сделано правильно
-1. Скачайте в отдельную папку файлы [em301_hrusha_ht_02.Rnw](/bdemeshev/pr201/raw/master/latex_examples/5_facts/5_facts.tex), [khrusha.jpg](/bdemeshev/pr201/raw/master/latex_examples/5_facts/khrusha.jpg), [tvims2012_data.csv](https://github.com/bdemeshev/em301/raw/master/datasets/tvims2012_data.csv), [name_sex.csv](https://github.com/bdemeshev/em301/raw/master/datasets/names_sex.csv).
-2. Откройте в R-studio файл em301_hrusha_ht_02.Rnw
-3. Скомпилируйте .Rnw в .pdf. Либо кликаем по маленькой pdf иконке, либо через File - Compile a pdf.
-4. Посмотрите готовый pdf с Хрюшиной домашкой и исходный .Rnw код
-* Самостоятельно: 
+
+1.2. Выбираем Tools-Install packages
+
+1.3. Пишем название пакета "knitr"
+
+1.4. При инсталляции выбираем любое зеркало
+
+2. Настройте R-studio на использование пакета knitr
+
+2.1. Выбираем Tools-Options, вкладка Sweave
+
+2.2. В графе "Weave Rnw files using:" выбираем knitr (а не Sweave)
+
+3. Проверьте, что всё сделано правильно
+
+3.1. Скачайте в отдельную папку файлы [em301_hrusha_ht_02.Rnw](/bdemeshev/pr201/raw/master/latex_examples/5_facts/5_facts.tex), [khrusha.jpg](/bdemeshev/pr201/raw/master/latex_examples/5_facts/khrusha.jpg), [tvims2012_data.csv](https://github.com/bdemeshev/em301/raw/master/datasets/tvims2012_data.csv), [name_sex.csv](https://github.com/bdemeshev/em301/raw/master/datasets/names_sex.csv).
+
+3.2. Откройте в R-studio файл em301_hrusha_ht_02.Rnw
+
+3.3. Скомпилируйте .Rnw в .pdf. Либо кликаем по маленькой pdf иконке, либо через File - Compile a pdf.
+
+3.4. Посмотрите готовый pdf с Хрюшиной домашкой и исходный .Rnw код
+
+4. Самостоятельно: 
 ....
 
 
