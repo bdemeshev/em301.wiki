@@ -21,7 +21,7 @@
 * Регрессия с качественной переменной
 
 Домашнее задание
-1. Установите дополнительный пакет knitr к R. Пакет knitr позволяет комбинировать latex и R. Для этого
+* Установите дополнительный пакет knitr к R. Пакет knitr позволяет комбинировать latex и R:
 
 1.1. Запускаем R-studio
 
@@ -31,13 +31,13 @@
 
 1.4. При инсталляции выбираем любое зеркало
 
-2. Настройте R-studio на использование пакета knitr
+* Настройте R-studio на использование пакета knitr:
 
 2.1. Выбираем Tools-Options, вкладка Sweave
 
 2.2. В графе "Weave Rnw files using:" выбираем knitr (а не Sweave)
 
-3. Проверьте, что всё сделано правильно
+* Проверьте, что всё сделано правильно:
 
 3.1. Скачайте в отдельную папку файлы [em301_hrusha_ht_02.Rnw](/bdemeshev/pr201/raw/master/latex_examples/5_facts/5_facts.tex), [khrusha.jpg](/bdemeshev/pr201/raw/master/latex_examples/5_facts/khrusha.jpg), [tvims2012_data.csv](https://github.com/bdemeshev/em301/raw/master/datasets/tvims2012_data.csv), [name_sex.csv](https://github.com/bdemeshev/em301/raw/master/datasets/names_sex.csv).
 
@@ -47,7 +47,7 @@
 
 3.4. Посмотрите готовый pdf с Хрюшиной домашкой и исходный .Rnw код
 
-4. Самостоятельно: 
+* Самостоятельно: 
 ....
 
 
