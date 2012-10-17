@@ -123,7 +123,7 @@
 
 ### Правильное отношение к научным исследованиям:
 * Аркадий и Борис Стругацкие, [Понедельник начинается в субботу](http://royallib.ru/book/strugatskiy_arkadiy/ponedelnik_nachinaetsya_v_subbotu.html)
-* Douglas Adams, Hitchhiker's guide to the galaxy, [rus](http://www.fb2books.ru/2011/06/%D0%B4%D1%83%D0%B3%D0%BB%D0%B0%D1%81-%D0%B0%D0%B4%D0%B0%D0%BC%D1%81-douglas-adams-%D0%B0%D0%B2%D1%82%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BC-%D0%BF%D0%BE-%D0%B3%D0%B0%D0%BB%D0%B0%D0%BA%D1%82/)
+* Douglas Adams, Hitchhiker's guide to the galaxy, [rus](http://www.fb2books.ru/2011/06/%D0%B4%D1%83%D0%B3%D0%BB%D0%B0%D1%81-%D0%B0%D0%B4%D0%B0%D0%BC%D1%81-douglas-adams-%D0%B0%D0%B2%D1%82%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BC-%D0%BF%D0%BE-%D0%B3%D0%B0%D0%BB%D0%B0%D0%BA%D1%82/), [eng](http://www.e-reading.org.ua/download.php?book=1009124)
 
 ### Конспекты вышкинского курса:
 * [Заметки Ивана Назарова](https://github.com/bdemeshev/em301/blob/master/hse_notes/nazarov,%20emetrix-summary.pdf?raw=true)
