@@ -12,7 +12,7 @@
 * Бриллианты
 * Медали на Олимпийских Играх
 * Аварии на английских шахтах
-* [Количество рождений](http://www.dartmouth.edu/~chance/teaching_aids/data/birthday.txt) в зависимости от дня года, [копия](https://github.com/bdemeshev/em301/blob/master/datasets/birthday.txt)
+* [Количество рождений](http://www.dartmouth.edu/~chance/teaching_aids/data/birthday.txt) в зависимости от дня года, [копия](https://github.com/bdemeshev/em301/raw/master/datasets/birthday.txt)
 * Курсы акций GOOGLE, опционы
 * Пробки на дорогах
 * Социальные сети
