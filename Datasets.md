@@ -12,14 +12,14 @@
 * Бриллианты
 * Медали на Олимпийских Играх
 * Аварии на английских шахтах
-* Количество рождений в зависимости от дня года
+* [Количество рождений](http://www.dartmouth.edu/~chance/teaching_aids/data/birthday.txt) в зависимости от дня года, [копия](https://github.com/bdemeshev/em301/blob/master/datasets/birthday.txt)
 * Курсы акций GOOGLE, опционы
 * Пробки на дорогах
 * Социальные сети
 * Аукционы
 * Цены на квартиры
 * [RLMS](http://www.cpc.unc.edu/projects/rlms-hse/)
-* Сумма джек-пота и объем продаж лотерейных билетов
+* [Сумма джек-пота и объем продаж](http://www.lottoreport.com/mmsales.htm) лотерейных билетов
 * Извержения гейзера Faithful: [txt](/bdemeshev/em301/raw/master/datasets/faithful_2011.txt), [source](http://www.geyserstudy.org/geyser.aspx?pGeyserNo=OLDFAITHFUL), [about geyser](http://en.wikipedia.org/wiki/Old_Faithful) 
 * Исследования школьного образования: [PISA](http://www.oecd.org/pisa/pisaproducts/), [NELS](), [TIMSS и PIRLS](http://timss.bc.edu/)
 
