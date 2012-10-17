@@ -122,7 +122,7 @@
 * Секретная [формула](blob/master/em301_grade_system.txt) расчёта оценки
 
 ### Правильное отношение к научным исследованиям:
-* Аркадий и Борис Стругацкие, Понедельник начинается в субботу
+* Аркадий и Борис Стругацкие, [Понедельник начинается в субботу](http://royallib.ru/book/strugatskiy_arkadiy/ponedelnik_nachinaetsya_v_subbotu.html)
 * Douglas Adams, Hitchhiker's guide to the galaxy
 
 ### Конспекты вышкинского курса:
