@@ -65,7 +65,7 @@
 * Сформировать команды: 1-3 человека. Зарегистрироваться на Kaggle.
 * Прочитать Introduction в Angrist, Pischke, Mostly harmless econometrics
 * Regression fallacy (заодно и история термина регрессия) Maddala
-
+* Модальная регрессия
 
 Семинар 1
 * Правила игры
