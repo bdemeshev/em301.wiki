@@ -68,6 +68,7 @@
 * Модальная регрессия
 * Ridge regression, [pdf](http://web.as.uky.edu/statistics/users/pbreheny/764-F11/notes/9-1.pdf)
 * Modal linear regression, [em algorithm](http://math.usask.ca/~longhai/doc/modlin.pdf)
+* Bayesian lasso [casella](http://www.stat.ufl.edu/~casella/Papers/Lasso.pdf)
 
 
 дз: подготовка к кр, недоделанные регрессии
