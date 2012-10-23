@@ -2,6 +2,9 @@
 СтRаница пRо R
 ==============
 
+### [Почему R?](http://r4stats.com/articles/popularity/)
+
+
 ### Установка R
 * [R project](http://www.r-project.org/), язык программирования ориентированный на статистику, эконометрику и т.д.
 * [R-studio](http://rstudio.org/), удобная графическая оболочка для R.
