@@ -1,6 +1,7 @@
 ### Установка
 
 ### Большие курсы/учебники
+* Stachursky, [Lectures on Computational Economics](http://johnstachurski.net/lectures/index.html)
 * Python [Scientific lecture notes](http://scipy-lectures.github.com/)
 * MIT course: Intro to computer science and [programming](https://www.edx.org/courses/MITx/6.00x/2012_Fall/about), obviously in python :)
 
