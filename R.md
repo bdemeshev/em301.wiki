@@ -1,4 +1,3 @@
-
 СтRаница пRо R
 ==============
 
@@ -22,6 +21,8 @@
 * [MLE in R](http://www.stat.umn.edu/geyer/5931/mle/mle.pdf): метод максимального правдоподобия
 * [Google R style guide](http://google-styleguide.googlecode.com/svn/trunk/google-r-style.html) - руководство по оформлению кода на R от Гугла
 * [Warning about warnings](http://www.r-bloggers.com/a-warning-about-warning/)
+* Рисование [карт](https://github.com/bdemeshev/em301/wiki/maps)
+* [Reproducible research](https://github.com/bdemeshev/em301/wiki/RR)
 
 ### Для тех, кто хочет сбежать из буржуйский пакетов на Свободу R:
 * [Matlab/R Reference](http://www.math.umaine.edu/~hiebeler/comp/matlabR.pdf), David Hiebeler: соответствие команд R и matlab. 
