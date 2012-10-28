@@ -6,6 +6,12 @@
 
 Для курса PR201 нужны: R, R-studio, Texlive, Texmaker, JAGS, потом будет ещё (?)
 
+### Отдельные странички:
+* [пRо R](https://github.com/bdemeshev/em301/wiki/R)
+* [LaTeX](https://github.com/bdemeshev/pr201/wiki/latex_examples)
+* [python](https://github.com/bdemeshev/em301/wiki/python)
+* mcmc (in progress)
+* reproducible research (in progress)
  
 ### Soft
 
@@ -48,17 +54,6 @@
 * [Pandoc](http://johnmacfarlane.net/pandoc/) - преобразование документов между разными форматами (latex, html, md, ReST, ...)
 * [Octave](http://www.gnu.org/software/octave/) - бесплатная замена matlab. Не рекомендую matlab вообще, но может кому пригодится
 * [Jmulti](http://www.jmulti.de/) - ещё одна open-source программа для анализа временных рядов, но она давно не обновлялась
-
-
-
-### Примечания по установке:
-
-Пакеты в R ставятся просто:
-* Убеждаемся, что есть Интернет
-* Запускаем R
-* Изнутри R ставим нужный пакет, `install.packages('name_of_package')` 
-
-В линуксе/на маке для установки пакетов лучше запускать R с правами администратора, `sudo R`
 
 
 ### Web сервисы:
