@@ -1,0 +1,9 @@
+
+
+Курсы
+-----
+
+* [Теория игр](https://github.com/bdemeshev/gt201/wiki/)
+* [Теория вероятностей](https://github.com/bdemeshev/pr201/wiki/)
+* [Эконометрика](https://github.com/bdemeshev/em301/wiki/)
+* [Байесовский подход с mcmc](https://github.com/bdemeshev/mc201/wiki/)
