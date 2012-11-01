@@ -1,4 +1,3 @@
-
 Курсы
 -----
 
@@ -6,3 +5,4 @@
 * [Теория вероятностей](https://github.com/bdemeshev/pr201/wiki/)
 * [Эконометрика](https://github.com/bdemeshev/em301/wiki/)
 * [Байесовский подход с mcmc](https://github.com/bdemeshev/mc201/wiki/)
+* [Стохастический анализ](https://github.com/bdemeshev/sc401/wiki/)
