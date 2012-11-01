@@ -41,6 +41,8 @@
 
 Ли Бо, «Одиноко сижу в горах Цзинтиншань»
 
+![Li Bo](http://upload.wikimedia.org/wikipedia/commons/4/4c/LiBai.jpg)
+
 ### Семинар 6, 18.10.12 
 * Ковариационная матрица, Cov(a,b)=E(ab')-E(a)E(b')
 * Свойства следа, tr(AB)=tr(BA), E(tr(A))=tr(E(A))
