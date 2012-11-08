@@ -16,6 +16,8 @@
 * [Заметки](raw/master/em301_theory.pdf)
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 
+### Семинар 8, 08.11.12
+* Семинара не было. Зато есть текст [домашки номер 3](https://github.com/bdemeshev/em301/raw/master/ht_03/ht_03.pdf). Исходник в [Rnw](https://github.com/bdemeshev/em301/raw/master/ht_03/ht_03.Rnw)
 
 ### Семинар 7, 01.11.12
 * Контрольная [работа 2](https://github.com/bdemeshev/em301/raw/master/kr_02/em301_kr_02.pdf)
