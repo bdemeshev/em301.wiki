@@ -20,6 +20,8 @@
 * Семинара не было. Зато есть текст [домашки номер 3](https://github.com/bdemeshev/em301/raw/master/ht_03/ht_03.pdf). Исходник в [Rnw](https://github.com/bdemeshev/em301/raw/master/ht_03/ht_03.Rnw)
 * Срок сдачи домашки: 15.11.12, до 15:11 по Москве. Принимается только в распечатанном виде. При оформлении можно использовать только R/Latex/Markdown.
 * На вопросы по домашке буду стараться оперативно отвечать.
+* Как вытащить из регрессии коэффициенты, доверительные интервалы и прочее: [Rpubs](http://rpubs.com/boris_demeshev/2624), исходник в [Rmd](https://github.com/bdemeshev/em301/raw/master/regression_in_R.Rmd).
+
 
 ### Семинар 7, 01.11.12
 * Контрольная [работа 2](https://github.com/bdemeshev/em301/raw/master/kr_02/em301_kr_02.pdf)
