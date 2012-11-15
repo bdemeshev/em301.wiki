@@ -8,8 +8,13 @@
     * задать "штраф" за использование научной записи, `options(scipen=10)`. Значением 10 можно поиграть.
 
 ### knitr
+* Не забудьте настроить R-studio на использование knitr вместо Sweave (Tools - Options - Sweave)
 * Чтобы подавить предупреждения, warnings, для куска кода следует указать опцию `<<warning=FALSE>>=`
 * Чтобы использовать русские буквы в заголовках графиках, подойдет опция `<<dev='cairo_pdf'>>=`
 * Проблема с русской кодировкой...
-    * Общая стратегия: переводить все файлы в одну кодировку. На linux и mac на utf8. На windows: если получается, то в utf8, если не получается, то в cp1251
+    * Общая стратегия: переводить все файлы в одну кодировку. На linux и mac в utf8. На windows: если получается, то в utf8, если не получается, то в cp1251.
+    * `\usepackage[utf8]{inputenc}` - инструкция для tex'а
+    * `options(encoding="utf8")` - инструкция для R
+    * Save with encoding, Reopen with encoding - в R-studio
+* `я`-проблема. Часто компиляция Rnw или Rmd файла с буквой `я` knitr'ом на Windows не проходит. Временное лечение - заменить `я` на `Я`. Один из [багрепортов](http://support.rstudio.org/help/discussions/problems/3830-knitr-halt-on-cyrillic-letter-ya-on-windows)
     
