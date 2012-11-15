@@ -8,13 +8,17 @@
 * [Наборы данных](wiki/Datasets)
 * [Используемый софт](wiki/Software)
 * [Черновой R блокнот](http://rpubs.com/boris_demeshev/1180): это мой черновик. Здесь я записываю тот код, который может оказаться полезным в этом курсе. Он может работать или не работать. Может из этого получится книжка, а может и не книжка... Rpubs - это новый проект, поэтому там много косяков...
-* Про [R](https://github.com/bdemeshev/em301/wiki/R), [LaTeX](https://github.com/bdemeshev/pr201/wiki/latex_examples) и [python](https://github.com/bdemeshev/em301/wiki/python)
+* [Про R](https://github.com/bdemeshev/em301/wiki/R), [LaTeX](https://github.com/bdemeshev/pr201/wiki/latex_examples) и [python](https://github.com/bdemeshev/em301/wiki/python)
 
 ## Логи семинаров и заметки к ним 
 
 ### Материалы ко всем семинарам:
 * [Заметки](raw/master/em301_theory.pdf)
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
+
+### Семинар 9, 15.11.12
+* Заделывание [пробоин](https://github.com/bdemeshev/em301/wiki/little_tricks). Если кто на своей windows/mac/linux шкуре знает еще какую мелочь, то напишите.
+ 
 
 ### Семинар 8, 08.11.12
 * Семинара не было. Зато есть текст [домашки номер 3](https://github.com/bdemeshev/em301/raw/master/ht_03/ht_03.pdf). Исходник в [Rnw](https://github.com/bdemeshev/em301/raw/master/ht_03/ht_03.Rnw)
