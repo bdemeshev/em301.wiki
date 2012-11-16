@@ -25,4 +25,5 @@
     * `options(encoding="utf8")` - инструкция для R
     * Save with encoding, Reopen with encoding - в R-studio
 * `я`-проблема. Часто компиляция Rnw или Rmd файла с буквой `я` knitr'ом на Windows не проходит. Временное лечение - заменить `я` на `Я`. Один из [багрепортов](http://support.rstudio.org/help/discussions/problems/3830-knitr-halt-on-cyrillic-letter-ya-on-windows)
+* установить опцию для всех кусков кода можно R командой `opts_chunk$set(echo=FALSE)`. Но локальные установки опций для конкретного куска будут иметь приоритет над этой глобальной опцией.
     
