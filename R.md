@@ -29,7 +29,7 @@
 ### Мои 5 копеек
 * R как калькулятор: [pdf](https://github.com/bdemeshev/pr201/raw/master/sem1_intro_R.pdf), [Rnw](https://github.com/bdemeshev/pr201/raw/master/sem1_intro_R.Rnw)
 * R^2 и прочее, что можно вытащить из регрессии: [Rpubs](http://rpubs.com/boris_demeshev/2624), [Rmd](https://github.com/bdemeshev/em301/raw/master/regression_in_R.Rmd)
-
+* [Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная записи и другие проблемки
 
 ### Для тех, кто хочет сбежать из буржуйский пакетов на Свободу R:
 * [Matlab/R Reference](http://www.math.umaine.edu/~hiebeler/comp/matlabR.pdf), David Hiebeler: соответствие команд R и matlab. 
