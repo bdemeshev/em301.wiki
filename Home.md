@@ -17,7 +17,7 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 
 ### [Ё](http://ru.wikipedia.org/wiki/%D0%81)-Семинар 11, 29.11.12: [Миф номер 7](http://www.gramota.ru/class/istiny/istiny_7_jo/), [Счастливая буква](http://www.gramota.ru/biblio/magazines/gramota/orthografia/28_127)
-* Контрольная [работа 3](https://github.com/bdemeshev/em301/raw/master/kr_03/em301_kr_03.pdf), [Rnw](https://github.com/bdemeshev/em301/Raw/master/kr_03/em301_kr_03.Rnw)-источник
+* Контрольная [работа 3](https://github.com/bdemeshev/em301/raw/master/kr_03/em301_kr_03.pdf), [Rnw](https://github.com/bdemeshev/em301/raw/master/kr_03/em301_kr_03.Rnw)-источник
 * Проверка гипотез, построение доверительных интервалов для коэффициента, для ожидания будущего y
 * Отчет по домашкам:
     * R^2 есть только в `summary(lm(...))`, его нет в `summary(glm(...))`
