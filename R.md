@@ -44,13 +44,16 @@
 * Видео-лекции курса Computing for Data Analysis: [неделя 1](http://www.youtube.com/playlist?list=PLjTlxb-wKvXNSDfcKPFH2gzHGyjpeCZmJ), [неделя 2](http://www.youtube.com/playlist?list=PLjTlxb-wKvXNnjUTX4C8IeIhPBjPkng6B), [неделя 3](http://www.youtube.com/playlist?list=PLjTlxb-wKvXOzI2h0F2_rYZHIXz8GWBop), [неделя 4](http://www.youtube.com/playlist?list=PLjTlxb-wKvXOdzysAE6qrEBN_aSBC0LZS). Сам курс доступен на [coursera.org](http://www.coursera.org)
 
 ### Рекомендуемые дополнительные пакеты:
-* vcd - мозаичный графики для таблиц сопряженности
-* ggplot2 - улучшенные графики
+* Графики:
+    * vcd - мозаичный графики для таблиц сопряженности
+    * ggplot2 - улучшенные графики
+    * lattice - graphics
 * knitr - грамотное программирование (комбинирование R и Latex, R и markdown, ...)
+* lmtest - дополнительные тесты для линейных моделей (Breusch-Pagan etc)
+* sandwich - HAC-оценки для ковариационной матрицы коэффициентов
 * plyr - data manipulation
 * RODBC, RMySQL - working with databases 
 * sqldf - working with databases
-* lattice - graphics
 * zoo - time series
 * Hmisc/rms - всякая мелочь
 * Rcurl - working with web pages
