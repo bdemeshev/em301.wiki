@@ -15,6 +15,12 @@
 ### Материалы ко всем семинарам:
 * [Заметки](raw/master/em301_theory.pdf)
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
+* [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
+
+### Семинар 12, 06.12.12.
+* Оцениваем параметры [методом максимального правдоподобия](http://rpubs.com/boris_demeshev/3098)
+* Если не очень ясно, то можно погуглить на "MLE in R". Вылезет [куча примеров](https://www.google.ru/search?q=mle+in+R).
+
 
 ### [Ё](http://ru.wikipedia.org/wiki/%D0%81)-Семинар 11, 29.11.12: [Миф номер 7](http://www.gramota.ru/class/istiny/istiny_7_jo/), [Счастливая буква](http://www.gramota.ru/biblio/magazines/gramota/orthografia/28_127)
 * Контрольная [работа 3](https://github.com/bdemeshev/em301/raw/master/kr_03/em301_kr_03.pdf), [Rnw](https://github.com/bdemeshev/em301/raw/master/kr_03/em301_kr_03.Rnw)-источник
