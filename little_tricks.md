@@ -24,8 +24,8 @@
     * `\usepackage[utf8]{inputenc}` - инструкция для tex'а
     * `options(encoding="utf8")` - инструкция для R
     * Save with encoding, Reopen with encoding - в R-studio
-* `я`-проблема. Часто компиляция Rnw или Rmd файла с буквой `я` knitr'ом на Windows не проходит. Один из [багрепортов](http://support.rstudio.org/help/discussions/problems/3830-knitr-halt-on-cyrillic-letter-ya-on-windows). Вероятно, это ошибка в пакете `knitr`.
+* `я`-проблема. Часто компиляция Rnw или Rmd файла с буквой `я` knitr'ом на Windows не проходит. Один из [багрепортов](http://support.rstudio.org/help/discussions/problems/3830-knitr-halt-on-cyrillic-letter-ya-on-windows). Вероятно, это ошибка в пакете `knitr`. Проблема возникает в R-studio, он указывает knitr'у на правильную кодировку. 
     * Временное лечение - заменить `я` на `Я`.
-    * Еще один костыль. Кодировать файл в одной кодировке. Компиляцию проводить в R предварительно указав **неправильную** кодировку. Например, у нас файл в `cp1251`. Запускаем R. `options(encoding="utf-8")`, `knit("myfile.Rmd")`, `knit2html("myfile.md")`. Вроде бы сработает!
+    * Способ 2. Запустить R. Подгрузить библиотеку knitr, `library(knitr)`. Откнитить документ командой `knit("myfile.Rmd")` или `knit("myfile.Rnw")`. Получившийся `tex`-файл можно открыть в texmaker и превратить в `pdf` оттуда. Получившийся `md`-файл можно открыть в Rstudio и превратить в `html` оттуда. Проверено на файле в кодировке cp1251. 
 * установить опцию для всех кусков кода можно R командой `opts_chunk$set(echo=FALSE)`. Но локальные установки опций для конкретного куска будут иметь приоритет над этой глобальной опцией.
-    
+* как отконвертировать файл с данными .Rdata из cp1251 в utf8 (или наоборот)?    
