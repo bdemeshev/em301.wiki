@@ -33,7 +33,7 @@
         * Книтим документ командой `knitr::knit("myfile.Rnw")`
         * Полученный `tex`-файл можно открыть в `texmaker`, полученный `md`-файл - в Rstudio.
     * Один из [багрепортов](http://support.rstudio.org/help/discussions/problems/3830-knitr-halt-on-cyrillic-letter-ya-on-windows)
-    * `\usepackage[utf8]{inputenc}` - инструкция для tex'а
-    * `options(encoding="utf8")` - инструкция для R
-    * Save with encoding, Reopen with encoding - в R-studio
-* как отконвертировать файл с данными .Rdata из cp1251 в utf8 (или наоборот)?    
+* В латехе кодировка указывается командой `\usepackage[utf8]{inputenc}` или `\usepackage[cp1251]{inputenc}`
+* `options(encoding="utf8")` - инструкция для R
+* Save with encoding, Reopen with encoding - в R-studio
+* как отконвертировать файл с данными .Rdata или другой из cp1251 в utf8 (или наоборот)?    
