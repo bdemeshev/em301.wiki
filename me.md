@@ -6,3 +6,4 @@
 * [Эконометрика](https://github.com/bdemeshev/em301/wiki/)
 * [Байесовский подход с mcmc](https://github.com/bdemeshev/mc201/wiki/)
 * [Стохастический анализ](https://github.com/bdemeshev/sc401/wiki/)
+* [Подготовительный курсы в магистратуру](https://github.com/bdemeshev/premaster_hse/wiki)
