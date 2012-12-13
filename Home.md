@@ -17,6 +17,11 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Семинар 13, 13.12.12.
+* Рисуем [красивую латеховскую табличку](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.pdf) из R. [Rnw](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.Rnw)-источник.
+* Домашнее задание [про модель CAPM и бабушку божий одуванчик](https://github.com/bdemeshev/em301/raw/master/ht_05/em301_ht_05.pdf).
+* Задача 14.4 и 14.5 на MLE из задачника по [теории вероятностей](https://github.com/bdemeshev/pr201/raw/master/probab_pset/new_el.pdf).
+
 ### Семинар 12, 06.12.12.
 * Оцениваем параметры [методом максимального правдоподобия](http://rpubs.com/boris_demeshev/3098)
 * Если не очень ясно, то можно погуглить на "MLE in R". Вылезет [куча примеров](https://www.google.ru/search?q=mle+in+R).
