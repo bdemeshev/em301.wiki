@@ -24,8 +24,9 @@
 * Настройки для windows
     * Добавьте путь к файлу `Rscript.exe` в переменную path
     * Добавьте путь к файлу `AcroRd32.exe` в переменную path
-    * Создайте пользовательскую команду в `texmaker` с текстом: 
-    * `Rscript.exe -e "knitr::knit('%.Rnw')" | | AcroRd32.exe %.pdf`
+    * Создайте пользовательскую команду в `texmaker` (User - User commands - Edit user commands) с текстом : 
+    * `Rscript -e "knitr::knit('%.Rnw')" | pdflatex -synctex=1 -interaction=nonstopmode %.tex | AcroRd32 %.pdf`
+* Отличия для mac и linux: пропускаем про "добавьте путь", заменяем AcroRd32 на `evince` в linux, и на `...` на mac.
 
 ### Семинар 12, 06.12.12.
 * Оцениваем параметры [методом максимального правдоподобия](http://rpubs.com/boris_demeshev/3098)
