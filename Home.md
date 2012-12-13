@@ -24,7 +24,9 @@
 * Настройки для windows
     * Добавьте путь к файлу `Rscript.exe` в переменную path
     * Добавьте путь к файлу `AcroRd32.exe` в переменную path
-    * Создайте пользовательскую команду в `texmaker` с текстом: `Rscript.exe -e "knitr::knit('%.Rnw')" | | AcroRd32.exe %.pdf`
+    * Создайте пользовательскую команду в `texmaker` с текстом: 
+    * `Rscript.exe -e "knitr::knit('%.Rnw')" | | AcroRd32.exe %.pdf`
+
 ### Семинар 12, 06.12.12.
 * Оцениваем параметры [методом максимального правдоподобия](http://rpubs.com/boris_demeshev/3098)
 * Если не очень ясно, то можно погуглить на "MLE in R". Вылезет [куча примеров](https://www.google.ru/search?q=mle+in+R).
