@@ -21,7 +21,10 @@
 * Рисуем [красивую латеховскую табличку](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.pdf) из R. [Rnw](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.Rnw)-источник.
 * Домашнее задание [про модель CAPM и бабушку божий одуванчик](https://github.com/bdemeshev/em301/raw/master/ht_05/em301_ht_05.pdf).
 * Задача 14.4 и 14.5 на MLE из задачника по [теории вероятностей](https://github.com/bdemeshev/pr201/raw/master/probab_pset/new_el.pdf).
-
+* Настройки для windows
+    * Добавьте путь к файлу `Rscript.exe` в переменную path
+    * Добавьте путь к файлу `AcroRd32.exe` в переменную path
+    * Создайте пользовательскую команду в `texmaker` с текстом: `Rscript.exe -e "knitr::knit('%.Rnw')" | | AcroRd32.exe %.pdf`
 ### Семинар 12, 06.12.12.
 * Оцениваем параметры [методом максимального правдоподобия](http://rpubs.com/boris_demeshev/3098)
 * Если не очень ясно, то можно погуглить на "MLE in R". Вылезет [куча примеров](https://www.google.ru/search?q=mle+in+R).
