@@ -15,7 +15,7 @@
 * Перенос длинной строки.
     * попробуйте `strwrap(...)`
     * В Rnw файле вместо `<<>>= ... @` попробуйте `\Sexpr{...}`
-* Обратный слэш при использовании `xtable`. К примеру, я хочу чтобы в таблице в заголовке столбца было `$\sigma$`. Добиваемся этого так. В самом тексте стоит `$\\sigma$`. Команда `xtable` вызывается с параметром `sanitize.colnames.function = identity`. Ответ на [stackoverflow](http://stackoverflow.com/questions/8732712).
+* Обратный слэш при использовании `xtable`. К примеру, я хочу чтобы в таблице в заголовке столбца было `$\sigma$`. Добиваемся этого так. В самом тексте стоит `$\\sigma$`. Команда `print(xtable())` вызывается с параметром `sanitize.colnames.function = identity`. Ответ на [stackoverflow](http://stackoverflow.com/questions/8732712).
 
 ### knitr
 * Не забудьте настроить R-studio на использование knitr вместо Sweave (Tools - Options - Sweave)
