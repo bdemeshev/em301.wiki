@@ -18,7 +18,7 @@
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
 ### Семинар 13, 13.12.12.
-* Рисуем [красивую латеховскую табличку](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.pdf) из R. [Rnw](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.Rnw)-источник.
+* Создаём [мини-отчёт](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.pdf) из R. [Rnw](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.Rnw)-источник.
 * Домашнее задание [про модель CAPM и бабушку божий одуванчик](https://github.com/bdemeshev/em301/raw/master/ht_05/em301_ht_05.pdf).
 * Задача 14.4 и 14.5 на MLE из задачника по [теории вероятностей](https://github.com/bdemeshev/pr201/raw/master/probab_pset/new_el.pdf).
 * Настройки для windows
