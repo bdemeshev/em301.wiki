@@ -28,7 +28,7 @@
     * `Rscript -e "knitr::knit('%.Rnw')" | pdflatex -synctex=1 -interaction=nonstopmode %.tex | AcroRd32 %.pdf`
     * Перейдите на кодировку cp1251: 
         * "Save with encoding" в R-studio 
-        * Cтрочка `\usepackage[cp1251]{encoding}` в `Rnw` файле
+        * Cтрочка `\usepackage[cp1251]{inputenc}` в `Rnw` файле
 * Отличия для mac и linux: пропускаем про "добавьте путь" и смену кодировки, заменяем `AcroRd32` на `evince` в linux, и на `...` на mac. 
 
 ### Семинар 12, 06.12.12.
