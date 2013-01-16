@@ -17,6 +17,18 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+
+### Семинар 15
+* Логистическое распределение (12.5)
+* Две формы представления логит-модели (12.6)
+* Оценка простой логит-модели (12.3)
+![WP](http://img.labirint.ru/images/comments_pic/1018/03labsdnb1273064260.jpg)
+* Дз: 4.9, 4.10, 4.11, 2.19, 2.20, 2.21
+
+## Новый Год!
+
+### Семинар 14, 20.12.12
+
 ### Семинар 13, 13.12.12.
 * Создаём [мини-отчёт](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.pdf) из R. [Rnw](https://github.com/bdemeshev/em301/raw/master/backslash_xtable/simple_latex_table.Rnw)-источник.
 * Домашнее задание [про модель CAPM и бабушку божий одуванчик](https://github.com/bdemeshev/em301/raw/master/ht_05/em301_ht_05.pdf).
