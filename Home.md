@@ -17,8 +17,10 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Семинар 16, 21.01.2013
+* Три теста: LM, LR, Wald
 
-### Семинар 15
+### Семинар 15, 14.01.2013
 * Логистическое распределение (12.5)
 * Две формы представления логит-модели (12.6)
 * Оценка простой логит-модели (12.3)
