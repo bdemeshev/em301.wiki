@@ -17,6 +17,12 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+
+### Семинар 17, 28.01.2013
+* Три теста: LM, LR, Wald (продолжение)
+* Стохастический регрессор
+* Дз [Титаник](https://github.com/bdemeshev/em301/raw/master/ht_titanic/ht_titanic.pdf)
+
 ### Семинар 16, 21.01.2013
 * Три теста: LM, LR, Wald
 
