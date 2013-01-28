@@ -19,6 +19,7 @@
 
 
 ### Семинар 17, 28.01.2013
+![Айсберг](http://www.titanic.infoall.info/img/aisb1.jpg)
 * Три теста: LM, LR, Wald (продолжение)
 * Стохастический регрессор
 * Дз [Титаник](https://github.com/bdemeshev/em301/raw/master/ht_titanic/ht_titanic.pdf)
