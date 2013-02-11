@@ -17,6 +17,15 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Семинар 19, 11.02.2013
+
+Контрольная по методу максимального правдоподобия. [Данные по погоде](https://github.com/bdemeshev/em301/raw/master/datasets/weather_nov_2012_moskow.csv) в Москве в ноябре 2012.
+
+[Вариант Белой Розы](https://github.com/bdemeshev/em301/raw/master/kr_04_ml_2_roses/kr_04_ml_white_rose.pdf). 
+
+[Вариант Алой Розы](https://github.com/bdemeshev/em301/raw/master/kr_04_ml_2_roses/kr_04_ml_red_rose.pdf).
+
+
 
 ### Семинар 17, 28.01.2013
 ![Айсберг](http://www.titanic.infoall.info/img/aisb1.jpg)
