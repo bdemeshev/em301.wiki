@@ -17,6 +17,9 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Семинар 20, 18.02.2013, Алая Роза
+* [gist](https://gist.github.com/bdemeshev/4976150) - разные графики для logit модели
+
 ### Семинар 19, 11.02.2013
 
 Контрольная по методу максимального правдоподобия. 
