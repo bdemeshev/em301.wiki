@@ -19,11 +19,10 @@
 
 ### Семинар 19, 11.02.2013
 
-Контрольная по методу максимального правдоподобия. [Данные по погоде](https://github.com/bdemeshev/em301/raw/master/datasets/weather_nov_2012_moskow.csv) в Москве в ноябре 2012.
-
-[Вариант Белой Розы](https://github.com/bdemeshev/em301/raw/master/kr_04_ml_2_roses/kr_04_ml_white_rose.pdf). 
-
-[Вариант Алой Розы](https://github.com/bdemeshev/em301/raw/master/kr_04_ml_2_roses/kr_04_ml_red_rose.pdf).
+Контрольная по методу максимального правдоподобия. 
+* [Данные по погоде](https://github.com/bdemeshev/em301/raw/master/datasets/weather_nov_2012_moskow.csv) в Москве в ноябре 2012.
+* [Вариант Белой Розы](https://github.com/bdemeshev/em301/raw/master/kr_04_ml_2_roses/kr_04_ml_white_rose.pdf). 
+* [Вариант Алой Розы](https://github.com/bdemeshev/em301/raw/master/kr_04_ml_2_roses/kr_04_ml_red_rose.pdf).
 
 
 
