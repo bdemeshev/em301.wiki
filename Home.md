@@ -17,6 +17,8 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Семинар 23, 11.03.2013, Алая Роза
+* [Метод опорных векторов, SVM](http://rpubs.com/boris_demeshev/r_cycle_11)
 
 ### Семинар 22, 04.03.2013, Алая Роза
 * [Метод главных компонент](http://rpubs.com/boris_demeshev/r_cycle_06)
