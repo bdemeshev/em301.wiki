@@ -21,23 +21,23 @@
 * Метод "Разделяй и властвуй! Затем соединяй!"
 * Длинные и широкие таблицы. Как растопить таблицу?
 * Кросс-валидация на примере SVM
-* [Конспект](http://rpubs.com/boris_demeshev/sem_099)
+* [Конспект](http://rpubs.com/boris_demeshev/sem_099), [Rmd](https://github.com/bdemeshev/em301/raw/master/sem_099_ddply_cv/sem_099_ddply_cv.Rmd)-файл
 
 ### Семинар 23, 11.03.2013, Алая Роза
-* [Метод опорных векторов, SVM](http://rpubs.com/boris_demeshev/r_cycle_11)
+* [Метод опорных векторов, SVM](http://rpubs.com/boris_demeshev/r_cycle_11), [Rmd](https://github.com/bdemeshev/em301/raw/master/R_cycle/11_svm.Rmd)-файл
 
 ### Семинар 23, 12.03.2013, Белая Роза
-* [Гетероскедастичность](http://rpubs.com/boris_demeshev/r_cycle_12)
+* [Гетероскедастичность](http://rpubs.com/boris_demeshev/r_cycle_12), [Rmd](https://github.com/bdemeshev/em301/raw/master/R_cycle/12_hetero.Rmd)-файл
 
 ### Семинар 22, 04.03.2013, Алая Роза
-* [Метод главных компонент](http://rpubs.com/boris_demeshev/r_cycle_06)
+* [Метод главных компонент](http://rpubs.com/boris_demeshev/r_cycle_06), [Rmd](https://github.com/bdemeshev/em301/raw/master/R_cycle/06_pca.Rmd)-файл
 * Квантильная регрессия
 
 ### Семинар 22, 04.03.2013, Белая Роза
 * Признаки мультиколлинеарности, VIF, CI
 * Переход к центрированным переменным - иллюзия борьбы
 * Ridge Regression
-* [Мультиколлинеарность в R](http://rpubs.com/boris_demeshev/r_cycle_05) расширенная версия
+* [Мультиколлинеарность в R](http://rpubs.com/boris_demeshev/r_cycle_05) расширенная версия, [Rmd](https://github.com/bdemeshev/em301/raw/master/R_cycle/05_multicollinearity.Rmd)-файл
 
 
 ### Семинар 21, 25.02.2013, Алая, Белая Розы и Кирилл Фурманов
