@@ -17,6 +17,9 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Семинар 25, 01.04.2013, Алая и Белая Розы
+* С 1-м апреля, [гетероскедастичность](https://github.com/bdemeshev/em301/raw/master/kr_05_2roses/kr_05_2roses.pdf)
+
 ### Семинар 24, 18.03.2013, Алая Роза
 * Метод "Разделяй и властвуй! Затем соединяй!"
 * Длинные и широкие таблицы. Как растопить таблицу?
