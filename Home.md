@@ -290,6 +290,10 @@
 * Dolf Schluter, [Quantitative methods in ecology and evolution](https://www.zoology.ubc.ca/~bio501/R/) Курс по статистике для магистров биологов. Хорошая подборка статей по статистике, хорошее введение в R. 
 * Farawae, [Practical regression and ANOVA using R](http://cran.r-project.org/doc/contrib/Faraway-PRA.pdf) Гетероскедастичность, мультиколлинеарность, метод главных компонент, Ridge regression, ANOVA.
 
+### Мелочи:
+* Теорема Фриша-Вау: [wikipedia](en.wikipedia.org/wiki/Frisch–Waugh–Lovell_theorem), [simple proof](mlovell.web.wesleyan.edu/Publications/SPFWLTheorem.pdf), [geometry](http://www.depeco.econo.unlp.edu.ar/doctrab/doc29.pdf)
+
+
 ### Форумы, где спросить совет...
 * [stats.stackexchange.com](http://stats.stackexchange.com) - по статистике
 * [maths.stackexchange.com](http://maths.stackexchange.com) - по студенческой математике
