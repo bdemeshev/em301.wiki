@@ -17,6 +17,17 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Семинар 27, 15.04.2013, Алая и Белая Розы
+* Про сданное дз:
+  * Больше графиков! Фантазируйте! Если написать пакет в R c новым графиком, то на него будет куча ссылок!
+  * [Мелкие хитрости](https://github.com/bdemeshev/em301/wiki/little_tricks)
+* Введение в пакет [`quantmod`](statmath.wu.ac.at/~hornik/QFS1/quantmod-vignette.pdf)
+* Стационарный процесс
+* Автокорреляционная функция
+
+### Семинар 26, 08.04.2013, Алая и Белая Розы
+
+
 ### Семинар 25, 01.04.2013, Алая и Белая Розы
 * С 1-м апреля, [гетероскедастичность](https://github.com/bdemeshev/em301/raw/master/kr_05_2roses/kr_05_2roses.pdf)
 
