@@ -21,7 +21,7 @@
 * Про сданное дз:
   * Больше графиков! Фантазируйте! Если написать пакет в R c новым графиком, то на него будет куча ссылок!
   * [Мелкие хитрости](https://github.com/bdemeshev/em301/wiki/little_tricks)
-* Введение в пакет [`quantmod`](statmath.wu.ac.at/~hornik/QFS1/quantmod-vignette.pdf)
+* Введение в пакет [`quantmod`](http://statmath.wu.ac.at/~hornik/QFS1/quantmod-vignette.pdf)
 * Стационарный процесс
 * Автокорреляционная функция
 
