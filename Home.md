@@ -17,6 +17,12 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Семинар 31, 20.05.2013. 
+* [О журналах "Звезда" и "Ленинград"](https://github.com/bdemeshev/em301/blob/master/ht_titanic/ht_titanic_report.md)
+* [Пакет `plm` для анализа панельных данных](http://cran.r-project.org/web/packages/plm/vignettes/plm.pdf)
+
+### Семинар 30, 13.05.2013. 
+
 ### Семинар 29, 29.04.2013. Сегодня оказывается номер семинара равнялся числу!
 * Прогнозирование в ARMA модели на несколько шагов вперед
 * Оценка ARMA модели в R
