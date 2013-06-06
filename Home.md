@@ -17,6 +17,18 @@
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
 * [Текущие оценки гр. 3101](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedDcwakFPakVfOU5BS3NheFVwczlOU2c&single=true&gid=7&output=html)
 
+### Большой Устный ЗАчёт, 04.06.2013
+* Тут будет описание
+
+### Семинар 33, 03.06.2013, Подготовка к БУЗе
+* Выписывание функции правдоподобия для гетероскедастичности
+* ...
+
+### Семинар 2^5, 27.05.2013, Кирилл Фурманов
+* Оценка систем уравнений 
+* VAR
+* [Пакет `systemfit` для оценки систем одновременных уравнений](http://cran.r-project.org/web/packages/systemfit/vignettes/systemfit.pdf)
+
 ### Семинар 31, 20.05.2013. 
 * [О журналах "Звезда" и "Ленинград"](https://github.com/bdemeshev/em301/blob/master/ht_titanic/ht_titanic_report.md)
 * [Пакет `plm` для анализа панельных данных](http://cran.r-project.org/web/packages/plm/vignettes/plm.pdf)
