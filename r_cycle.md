@@ -1,10 +1,10 @@
 # Цикл маленьких заметок по R
 
-* [01. Работа с качественными переменными в R](http://rpubs.com/boris_demeshev/r_cycle_01)
-* [02. ](http://rpubs.com/boris_demeshev/r_cycle_02)
+* [01. Работа с качественными переменными](http://rpubs.com/boris_demeshev/r_cycle_01)
+* [02. Апельсины и простая регрессия](http://rpubs.com/boris_demeshev/r_cycle_02)
 * [03. ](http://rpubs.com/boris_demeshev/r_cycle_03)
 * [04. Визуализация результатов logit регрессии](http://rpubs.com/boris_demeshev/r_cycle_04)
-* [05. ](http://rpubs.com/boris_demeshev/r_cycle_05)
+* [05. Мультиколлинеарность](http://rpubs.com/boris_demeshev/r_cycle_05)
 * [06. ](http://rpubs.com/boris_demeshev/r_cycle_06)
 * [07. ](http://rpubs.com/boris_demeshev/r_cycle_07)
 * [08. ](http://rpubs.com/boris_demeshev/r_cycle_08)
