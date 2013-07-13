@@ -1,4 +1,3 @@
-
 СтRаница пRо R
 ==============
 
@@ -27,9 +26,9 @@
 * [18. Преобразования данных](http://rpubs.com/boris_demeshev/r_cycle_18)
 
 ### Установка R
+Важно! Устанавливайте R и R-studio в папку без русских букв! Особенно велик риск этой ошибки под windows с русским логином! Сделайте английский логин пока не поздно, но если уже поздно, то хотя бы ставьте программы в английские папки! Описание проблемы ["The R session had a fatal error"](http://support.rstudio.org/help/discussions/problems/3813-fatal-error)
 * [R project](http://www.r-project.org/), язык программирования ориентированный на статистику, эконометрику и т.д.
 * [R-studio](http://rstudio.org/), удобная графическая оболочка для R.
-* Важно! Устанавливайте R и R-studio в папку без русских букв! Особенно велик риск этой ошибки под windows с русским логином! Сделайте английский логин пока не поздно, но если уже поздно, то хотя бы ставьте программы в английские папки! Описание проблемы ["The R session had a fatal error"](http://support.rstudio.org/help/discussions/problems/3813-fatal-error)
 
 ### Книжки по R, free
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
