@@ -1,17 +1,11 @@
-Принципиально использую только открытый бесплатный софт, по возможности кросс-платформенный. Считаю, что использование проприетарного софта в научных исследованиях разобщает людей и делает исследования трудно воспроизводимыми.
+Для курса EM301 вероятно нужны: Gretl, R, R-studio, Texlive, Texmaker
 
-Пока не поздно, сотрите Windows и поставьте Linux! Если не знаете какой Linux выбрать, то берите [ubuntu](http://www.ubuntu.com/). Если уже есть мак, то можно оставить :)
-
-Для курса EM301 нужны: Gretl, R, R-studio, Texlive, Texmaker, JAGS, потом будет ещё (?)
-
-Для курса PR201 нужны: R, R-studio, Texlive, Texmaker, JAGS, потом будет ещё (?)
+Для курса PR201 вероятно нужны: R, R-studio, Texlive, Texmaker
 
 ### Отдельные странички:
 * [пRо R](https://github.com/bdemeshev/em301/wiki/R)
 * [LaTeX](https://github.com/bdemeshev/pr201/wiki/latex_examples)
 * [python](https://github.com/bdemeshev/em301/wiki/python)
-* mcmc (in progress)
-* reproducible research (in progress)
  
 ### Soft
 
@@ -33,7 +27,7 @@
     * rjags - интеграция R с JAGS
 * [JAGS](http://mcmc-jags.sourceforge.net/) - реализация алгоритма Гиббса c R-подобных синтаксисом
 * [STAN](http://mc-stan.org/) - аналог JAGS для моделей с большой размерностью, реализация алгоритма Гиббса с C-подобным синтаксисом
-* [Texlive](http://www.tug.org/texlive/), обязательно выбирать full-scheme при инсталляции! Latex - это самое лучшее для вёрстки математических документов! Владельцы mac'ов могут вместо Texlive ставить [mactex](http://www.tug.org/mactex/).
+* [Texlive](http://www.tug.org/texlive/), обязательно выбирать full-scheme при инсталляции! Latex - это самое лучшее для вёрстки математических документов! Владельцы mac'ов могут вместо Texlive ставить [mactex](http://www.tug.org/mactex/). Под windows можно заменить Texlive на [miktex](http://miktex.org/).
 * [Texmaker](http://www.xm1math.net/texmaker/), удобная графическая оболочка для Latex 
 * [Python](http://www.python.org/), самый перспективный для научных целей язык программирования общего назначения.
 После установки Python имеет смысл поставить дополнительные пакеты:
@@ -61,3 +55,9 @@
 * [drive.google.com](http://drive.google.com) - хранилище файлов и совместный доступ к документам
 * [gist.github.com/](https://gist.github.com/) - быстро копируем текст в интернет
 * [bit.ly](https://bitly.com/) - один из сервисов сокращения ссылок
+
+### Точка зрения
+
+Принципиально использую только открытый бесплатный софт, по возможности кросс-платформенный. Считаю, что использование проприетарного софта в научных исследованиях разобщает людей и делает исследования трудно воспроизводимыми. Пока не поздно, сотрите Windows и поставьте Linux :) Если не знаете какой Linux выбрать, то берите [ubuntu](http://www.ubuntu.com/). Если уже есть мак, то так и быть можно оставить :)
+
+
