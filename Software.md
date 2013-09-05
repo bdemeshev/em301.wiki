@@ -12,34 +12,11 @@
 * [Gretl](http://gretl.sourceforge.net/), программа для эконометрических расчётов с графическим интерфейсом, есть встроенный язык программирования hansl
 * [R project](http://www.r-project.org/), язык программирования ориентированный на статистику, эконометрику и т.д. Маньяки ставят [R на андроид](http://rwiki.sciviews.org/doku.php?id=getting-started:installation:android). 
 * [R-studio](http://rstudio.org/), удобная графическая оболочка для R.
-После установки R имеет смысл поставить дополнительные пакеты:
-    * vcd - мозаичный графики для таблиц сопряженности
-    * ggplot2 - улучшенные графики
-    * knitr - грамотное программирование (комбинирование R и Latex, R и markdown, ...)
-    * quantmod - скачивание данных с yahoo.finance, google.finance и т.д.
-    * plyr - data manipulation
-    * RODBC, RMySQL - working with databases 
-    * sqldf - working with databases
-    * lattice - graphics
-    * zoo - time series
-    * Hmisc/rms - всякая мелочь
-    * Rcurl - working with web pages
-    * XML - working with xml
-    * rjags - интеграция R с JAGS
 * [JAGS](http://mcmc-jags.sourceforge.net/) - реализация алгоритма Гиббса c R-подобных синтаксисом
 * [STAN](http://mc-stan.org/) - аналог JAGS для моделей с большой размерностью, реализация алгоритма Гиббса с C-подобным синтаксисом
 * [Texlive](http://www.tug.org/texlive/), обязательно выбирать full-scheme при инсталляции! Latex - это самое лучшее для вёрстки математических документов! Владельцы mac'ов могут вместо Texlive ставить [mactex](http://www.tug.org/mactex/). Под windows можно заменить Texlive на [miktex](http://miktex.org/).
 * [Texmaker](http://www.xm1math.net/texmaker/), удобная графическая оболочка для Latex 
 * [Python](http://www.python.org/), самый перспективный для научных целей язык программирования общего назначения.
-После установки Python имеет смысл поставить дополнительные пакеты:
-    * ipython - удобная интерактивная среда для работы
-    * numpy - работа с матрицами
-    * scipy - научные функции
-    * matplotlib.pyplot - графика
-    * statsmodels.api - оценка статистических моделей
-    * pandas - работа с массивами данных
-    * pymc - алгоритмы MCMC на питоне
-    * [pweave](http://mpastell.com/pweave/) - комбинирование Latex и Python
 * [Sage](http://www.sagemath.org/) - комбинация всех открытых математических пакетов под python
 * [git](http://git-scm.com/) и [mercurial](http://mercurial.selenic.com/) - лучшие динамические системы контроля версий. Можно выбрать любую.
 * [smartgit](http://www.syntevo.com/smartgit/index.html), - одна из графических оболочек к системе контроля версий
