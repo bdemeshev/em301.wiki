@@ -1,5 +1,16 @@
 ### Установка
 
+* После установки Python имеет смысл поставить дополнительные пакеты:
+    * ipython - удобная интерактивная среда для работы
+    * numpy - работа с матрицами
+    * scipy - научные функции
+    * matplotlib.pyplot - графика
+    * statsmodels.api - оценка статистических моделей
+    * pandas - работа с массивами данных
+    * pymc - алгоритмы MCMC на питоне
+    * [pweave](http://mpastell.com/pweave/) - комбинирование Latex и Python
+
+
 ### Большие курсы/учебники
 * Stachursky, [Lectures on Computational Economics](http://johnstachurski.net/lectures/index.html)
 * Python [Scientific lecture notes](http://scipy-lectures.github.com/)
