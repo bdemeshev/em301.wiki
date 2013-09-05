@@ -16,6 +16,7 @@
     * vcd - мозаичный графики для таблиц сопряженности
     * ggplot2 - улучшенные графики
     * knitr - грамотное программирование (комбинирование R и Latex, R и markdown, ...)
+    * quantmod - скачивание данных с yahoo.finance, google.finance и т.д.
     * plyr - data manipulation
     * RODBC, RMySQL - working with databases 
     * sqldf - working with databases
