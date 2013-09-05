@@ -13,7 +13,7 @@
 ## Материалы ко всем семинарам:
 * [Отдельные сюжеты](raw/master/em301_theory.pdf). Разные сюжеты, на которые хотелось бы обратить внимание.
 * [Зародыш задачника](raw/master/em1_pset/em1_pset.pdf). Если непонятно условие какой-нибудь задачи, то смело пишите вопрос на boris.demeshev@gmail.com.
-* Текущие оценки [гр. 3102 и 3111i]()
+* Текущие оценки [гр. 3107 и 311i](https://docs.google.com/spreadsheet/pub?key=0Aj303DNq-IgedGpxU0xJSXlnNFpEYWlrZVYtMk9ZSHc&output=html)
 
 ## Логи семинаров
 
