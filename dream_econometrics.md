@@ -118,8 +118,11 @@
 * IRF
 
 Семинар 31.
+* Parsing the web using R
 
 Семинар 32.
+* Kalman Filter
+* Kalman Filter + ML with updating
 
 Семинар 33.
 
