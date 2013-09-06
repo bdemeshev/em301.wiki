@@ -21,8 +21,8 @@
 ### Семинар 1. 5 сентября, 36 лет назад запущен Voyager-1, [Pale Blue Dot](http://ru.wikipedia.org/wiki/Pale_Blue_Dot)
 * Метод наименьших квадратов
 * Задачи: Взвешиваем два слитка, Оцениваем температуру за окном, Несколько человек сидящих в ряд оценивают расстояние от своего носа до окна
-* Строим график акций Гугла: [.Rnw, windows]()-версия, [.Rnw, mac/linux]()-версия, готовый [.pdf]()
-* Набор для творчества! [.Rnw, windows]()-версия или [.Rnw, mac/linux]()-версия.
+* Строим график акций Гугла: [.Rnw, windows](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo_win.Rnw)-версия, [.Rnw, mac/linux](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw)-версия, готовый [.pdf](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.pdf)
+* Набор для творчества! [.Rnw, windows](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template_win.Rnw)-версия или [.Rnw, mac/linux](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template.Rnw)-версия.
 * Поставить: 
   * Windows: R, R-studio, Miktex, Texmaker
   * Mac: R, R-studio, Mactex, Texmaker
