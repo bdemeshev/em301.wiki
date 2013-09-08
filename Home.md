@@ -28,6 +28,7 @@
   * Mac: R, R-studio, Mactex, Texmaker
   * Linux: R, R-studio, Texlive, Texmaker
   * При установке Miktex/Mactex/Texlive выбирать опцию FULL install.
+  * При установке Miktex в опции "Load packages on the fly" поставить Yes.
   * Все программы ставить в папки, НЕ содержащие русских букв
   * На всякий случай, [все ссылки](wiki/Software)
 * Настройка:
@@ -35,7 +36,7 @@
   * Ставим дополнительные пакеты knitr, quantmod, ggplot2 (Tools-Install packages)
   * Tools-Options-Sweave-Weave .Rnw files using... выбираем knitr
   * Перезапускаем R-studio
-
+* Источники мудрости: [винетка quantmod](statmath.wu.ac.at/~hornik/QFS1/quantmod-vignette.pdf), 
 
 
 ## Литература и ссылки
