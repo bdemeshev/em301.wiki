@@ -36,7 +36,9 @@
   * Ставим дополнительные пакеты knitr, quantmod, ggplot2 (Tools-Install packages)
   * Tools-Options-Sweave-Weave .Rnw files using... выбираем knitr
   * Перезапускаем R-studio
-* Источники мудрости: [винетка quantmod](statmath.wu.ac.at/~hornik/QFS1/quantmod-vignette.pdf), Краткая [шпаргалка](http://cran.r-project.org/doc/contrib/Short-refcard.pdf) по функциям
+* Источники мудрости: 
+  * [винетка quantmod](statmath.wu.ac.at/~hornik/QFS1/quantmod-vignette.pdf)
+  * [Краткая шпаргалка](http://cran.r-project.org/doc/contrib/Short-refcard.pdf) по функциям
 
 
 ## Литература и ссылки
