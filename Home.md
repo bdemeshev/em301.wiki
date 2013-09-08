@@ -22,6 +22,9 @@
 * Метод наименьших квадратов
 * Задачи: Взвешиваем два слитка, Оцениваем температуру за окном, Несколько человек сидящих в ряд оценивают расстояние от своего носа до окна
 * Строим график акций Гугла: [.Rnw, windows](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo_win.Rnw)-версия, [.Rnw, mac/linux](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw)-версия, готовый [.pdf](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.pdf)
+  * Файл .Rnw нужно сохранить целиком, кликнув на нём правой кнопкой мышки
+  * Открыть сохраненный .Rnw файл в R-studio
+  * Если всё сделано установлено правильно, то при нажатии "Compile pdf" должен выйти .pdf файл.
 * Набор для творчества! [.Rnw, windows](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template_win.Rnw)-версия или [.Rnw, mac/linux](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template.Rnw)-версия.
 * Поставить: 
   * Windows: R, R-studio, Miktex, Texmaker
