@@ -20,7 +20,10 @@
 
 ### Семинар 1. 5 сентября, 36 лет назад запущен Voyager-1, [Pale Blue Dot](http://ru.wikipedia.org/wiki/Pale_Blue_Dot)
 * Метод наименьших квадратов
-* Задачи: Взвешиваем два слитка, Оцениваем температуру за окном, Несколько человек сидящих в ряд оценивают расстояние от своего носа до окна
+* Задачи: 
+  * Взвешиваем два слитка
+  * Оцениваем температуру за окном
+  * Несколько человек сидящих в ряд оценивают расстояние от своего носа до окна
 * ПОДРОБНАЯ [**инструкция по установке**](https://github.com/bdemeshev/em301/wiki/install_bundle) софта.
 * Набор для творчества! [.Rnw, windows](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template_win.Rnw)-версия или [.Rnw, mac/linux](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template.Rnw)-версия.
 * Источники мудрости: 
