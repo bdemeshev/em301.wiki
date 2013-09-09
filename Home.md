@@ -21,25 +21,8 @@
 ### Семинар 1. 5 сентября, 36 лет назад запущен Voyager-1, [Pale Blue Dot](http://ru.wikipedia.org/wiki/Pale_Blue_Dot)
 * Метод наименьших квадратов
 * Задачи: Взвешиваем два слитка, Оцениваем температуру за окном, Несколько человек сидящих в ряд оценивают расстояние от своего носа до окна
-* Строим график акций Гугла: [.Rnw, windows](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo_win.Rnw)-версия, [.Rnw, mac/linux](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw)-версия, готовый [.pdf](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.pdf)
-  * Файл .Rnw нужно сохранить целиком, кликнув на нём правой кнопкой мышки
-  * Открыть сохраненный .Rnw файл в R-studio
-  * Если всё сделано установлено правильно, то при нажатии "Compile pdf" должен выйти .pdf файл.
+* ПОДРОБНАЯ [**инструкция по установке**](https://github.com/bdemeshev/em301/wiki/install_bundle) софта.
 * Набор для творчества! [.Rnw, windows](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template_win.Rnw)-версия или [.Rnw, mac/linux](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template.Rnw)-версия.
-* Поставить: 
-  * Windows: R, R-studio, Miktex, Texmaker
-  * Mac: R, R-studio, Mactex, Texmaker
-  * Linux: R, R-studio, Texlive, Texmaker
-  * При установке Miktex/Mactex/Texlive выбирать опцию FULL install.
-  * При установке Miktex в опции "Load packages on the fly" поставить Yes.
-  * Все программы ставить в папки, НЕ содержащие русских букв. Если имя пользователя написано кириллицей, то его лучше сменить.
-  * На всякий случай, [все ссылки](wiki/Software)
-* Настройка:
-  * Запускаем R-studio
-  * Ставим дополнительные пакеты knitr, quantmod, ggplot2 (Tools-Install packages)
-    * Иногда R-studio под Windows не может установить пакеты по причине кривой политики безопасности. Появляется сообщение в духе "default library is not writable". В этом случае могут сработать два способа. Способ 1: согласиться на "create personal library". Способ 2: запустить R-studio с правами администратора, кликнув правой кнопкой мыши на его иконке, и повторить установку пакетов.
-  * Tools-Options-Sweave-Weave .Rnw files using... выбираем knitr
-  * Перезапускаем R-studio
 * Источники мудрости: 
   * [винетка quantmod](statmath.wu.ac.at/~hornik/QFS1/quantmod-vignette.pdf)
   * [Краткая шпаргалка](http://cran.r-project.org/doc/contrib/Short-refcard.pdf) по функциям
