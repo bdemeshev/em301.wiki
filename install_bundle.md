@@ -16,7 +16,7 @@
   * В разделе Tools-Options-Sweave-Weave .Rnw files using... выбрать knitr
   * Перезапустить R-studio
 * Проверка.
-  * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template_win.Rnw), кодировка win1251. Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
+  * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo_win.Rnw), кодировка win1251. Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
   * Сохранить .Rnw файл в папку НЕ содержащую русских букв. Если логин русский, то НЕ на рабочий стол.
   * Из R-studio открыть этот .Rnw файл.
   * Если кириллические буквы не видны, то: File-Reopen with encoding. Поставить обе галки (Show all endodings, Set as default). Выбрать кодировку Windows-1251. Нажать ОК. 
@@ -34,7 +34,7 @@
   * В разделе Tools-Options-Sweave-Weave .Rnw files using... выбрать knitr
   * Перезапустить R-studio
 * Проверка.
-  * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/rnw_template/rnw_template.Rnw), кодировка utf8. Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
+  * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw), кодировка utf8. Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
   * Из R-studio открыть этот .Rnw файл 
   * Кликнуть compile pdf. Если всё было сделано верно, то через некоторое время получится pdf файл.
 
