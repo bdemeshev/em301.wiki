@@ -24,6 +24,7 @@
 * [16. Смешные xkcd-графики](http://rpubs.com/boris_demeshev/r_cycle_16) Хм! Тут в самую тему непараметрическая регрессия!
 * [17. Метод максимального правдоподобия](http://rpubs.com/boris_demeshev/r_cycle_17)
 * [18. Преобразования данных](http://rpubs.com/boris_demeshev/r_cycle_18)
+* [19. Облачные вычисления с R](http://rpubs.com/boris_demeshev/r_cycle_19)
 
 ### Установка R
 Важно! Устанавливайте R и R-studio в папку без русских букв! Особенно велик риск этой ошибки под windows с русским логином! Сделайте английский логин пока не поздно, но если уже поздно, то хотя бы ставьте программы в английские папки! Описание проблемы ["The R session had a fatal error"](http://support.rstudio.org/help/discussions/problems/3813-fatal-error)
