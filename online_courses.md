@@ -6,21 +6,21 @@
 * [oyc.yale.edu](http://oyc.yale.edu)
 
 ## К эконометрике полезны:
-* Computing for Data Analysis (coursera)
-* Data Analysis (coursera)
-* Introduction to Computational Finance and Financial Econometrics (coursera)
-* Neural Networks for Machine Learning (coursera)
-* Scientific Computing (coursera) несмотря на то, что используют классово чуждый matlab :)
-* Computational Methods for Data Analysis (coursera) несмотря на то, что используют классово чуждый matlab :)
-* Introduction to Databases  (coursera)
+* [Computing for Data Analysis](https://www.coursera.org/course/compdata) (coursera)
+* [Data Analysis](https://www.coursera.org/course/dataanalysis) (coursera)
+* [Introduction to Computational Finance and Financial Econometrics](https://www.coursera.org/course/compfinance) (coursera)
+* [Neural Networks for Machine Learning](https://www.coursera.org/course/neuralnets) (coursera)
+* [Scientific Computing](https://www.coursera.org/course/scientificcomp) (coursera) несмотря на классово чуждый matlab :)
+* [Computational Methods for Data Analysis](https://www.coursera.org/course/compmethods) (coursera) несмотря на классово чуждый matlab :)
+* [Introduction to Databases](https://www.coursera.org/course/db)  (coursera)
 * [Learning from data](https://www.edx.org/course/caltechx/cs1156x/learning-data/1120) (edx)
 
 ## К теории вероятностей полезны:
-* Statistics One (coursera)
-* Mathematical Biostatistics Boot Camp 1, 2 (coursera)
+* [Statistics One](https://www.coursera.org/course/stats1) (coursera)
+* Mathematical Biostatistics [Boot Camp 1](https://www.coursera.org/course/biostats), [Boot Camp 2](https://www.coursera.org/course/biostats2) (coursera)
 
 ## К теории игр полезны:
-* Game theory (yale)
-* Game theory (coursera)
+* [Game theory](http://oyc.yale.edu/economics/econ-159) (yale)
+* [Game theory](https://www.coursera.org/course/gametheory) (coursera)
 
 Успехи на этих курсах будут всячески поощряться! Если есть вопросы по другим курсам --- смело спрашивайте!
