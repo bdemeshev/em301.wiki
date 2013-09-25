@@ -13,6 +13,7 @@
 * Scientific Computing (coursera) несмотря на то, что используют классово чуждый matlab :)
 * Computational Methods for Data Analysis (coursera) несмотря на то, что используют классово чуждый matlab :)
 * Introduction to Databases  (coursera)
+* [Learning from data](https://www.edx.org/course/caltechx/cs1156x/learning-data/1120) (edx)
 
 ## К теории вероятностей полезны:
 * Statistics One (coursera)
