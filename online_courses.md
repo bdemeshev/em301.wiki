@@ -5,6 +5,11 @@
 * [ocw.mit.edu](http://ocw.mit.edu/index.htm)
 * [oyc.yale.edu](http://oyc.yale.edu)
 
+## Чуть менее популярные
+* [academicearth](http://academicearth.org/)
+* [khanacademy](https://www.khanacademy.org/)
+
+
 ## К эконометрике полезны:
 * [Computing for Data Analysis](https://www.coursera.org/course/compdata) (coursera)
 * [Data Analysis](https://www.coursera.org/course/dataanalysis) (coursera)
