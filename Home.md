@@ -129,6 +129,7 @@
 
 (можно купить или найти в чёрном-чёрном Интернете, gen.lib.rus.ec):
 * Freedman, Statistical models
+* Sever, Linear Regression Analysis, хорошо изложена матричная сторона дела. Есть перевод первого издания на русский.
 
 ### Разное
 * [Гимн-памятка](raw/master/hymn_reminder_econometrix.txt) эконометристу (коллектив авторов)
