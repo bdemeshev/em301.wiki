@@ -9,7 +9,6 @@
 * [Про R](https://github.com/bdemeshev/em301/wiki/R)
 * [LaTeX](https://github.com/bdemeshev/pr201/wiki/latex_examples) 
 * [Весь используемый софт](wiki/Software)
-* Hi
 
 ## Материалы ко всем семинарам:
 * [Отдельные сюжеты](raw/master/em301_theory.pdf). Разные сюжеты, на которые хотелось бы обратить внимание.
