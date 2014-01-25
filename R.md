@@ -58,8 +58,9 @@
 * [Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная записи и другие проблемки
 
 ### R online
-* OpenCPU: [knitr](https://public.opencpu.org/userapps/jun9/knitr/)
+* [OpenCPU: knitr](https://public.opencpu.org/ocpu/library/markdownapp/www/)
 * [http://pbil.univ-lyon1.fr/Rweb/](http://pbil.univ-lyon1.fr/Rweb/)
+* [Sage cloud](https://cloud.sagemath.com/)
 * [http://www.rseek.org](http://www.rseek.org) Специализированный поиск от гугла по R тематике
 
 ### Видео
