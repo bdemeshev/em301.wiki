@@ -21,6 +21,7 @@
 ### Семинар b_5, 13 февраляя 2014
 * Гетероскедастичность. Последствия и новая формула для оценки $Var(\hat{\beta})$
 * Домашнее задание про [RLMS и гетероскедастичность](https://github.com/bdemeshev/em301/raw/master/2013/ht_rlms/ht_rlms.pdf)
+* [Гетероскедастичность в R](http://rpubs.com/boris_demeshev/r_cycle_12).
 
 ### Семинар b_4, 6 февраляя 2014
 * Контрольная [по максимальному правдоподобию](https://github.com/bdemeshev/em301/raw/master/2013/kr_ml_2014_02/kr_ml.pdf)
