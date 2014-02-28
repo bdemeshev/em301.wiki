@@ -146,7 +146,7 @@
 
 * [Официальная программа](http://www.hse.ru/edu/courses/34461507.html) курса
 * Программа [моей мечты](wiki/dream_econometrics)
-* Секретная [формула](blob/master/em301_grade_system.txt) расчёта оценки
+* Секретная [формула](https://github.com/bdemeshev/em301/raw/master/em301_grade_system.txt) расчёта оценки
 * Логи семинаров [2012-2013](wiki/wiki_2012_2013)
 
 ### Правильное отношение к научным исследованиям:
