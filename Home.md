@@ -17,6 +17,13 @@
 
 ## Логи семинаров
 
+### Семинар b_7, 27 февраля 2014
+* ответы на вопросы по дз
+* тест Уайта в R: руками и готовая функция
+
+### Семинар b_6, 20 февраля 2014
+* Разбор кр по ML
+
 ### Семинар b_5, 13 февраля 2014
 * Гетероскедастичность. Последствия и новая формула для оценки $Var(\hat{\beta})$
 * Домашнее задание про [RLMS и гетероскедастичность](https://github.com/bdemeshev/em301/raw/master/2013/ht_rlms/ht_rlms.pdf)
@@ -161,6 +168,7 @@
 * Dolf Schluter, [Quantitative methods in ecology and evolution](https://www.zoology.ubc.ca/~bio501/R/) Курс по статистике для магистров биологов. Хорошая подборка статей по статистике, хорошее введение в R. 
 * Farawae, [Practical regression and ANOVA using R](http://cran.r-project.org/doc/contrib/Faraway-PRA.pdf) Гетероскедастичность, мультиколлинеарность, метод главных компонент, Ridge regression, ANOVA.
 * Никита Артамонов, [Введение в эконометрику](http://img1.liveinternet.ru/images/attach/c/2//3833/3833271_econometrics.pdf)
+* Кирилл Фурманов, [Сборник задач на личной страничке](http://www.hse.ru/org/persons/503346)
 
 ### Мелочи:
 * Теорема Фриша-Вау: [wikipedia](http://en.wikipedia.org/wiki/Frisch–Waugh–Lovell_theorem), [simple proof](http://mlovell.web.wesleyan.edu/Publications/SPFWLTheorem.pdf), [geometry](http://www.depeco.econo.unlp.edu.ar/doctrab/doc29.pdf)
