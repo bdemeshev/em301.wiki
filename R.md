@@ -13,7 +13,7 @@
 * [05. Мультиколлинеарность](http://rpubs.com/boris_demeshev/r_cycle_05)
 * [06. Метод главных компонент](http://rpubs.com/boris_demeshev/r_cycle_06)
 * [07. Квантильная регрессия](http://rpubs.com/boris_demeshev/r_cycle_07)
-* [08. ](http://rpubs.com/boris_demeshev/r_cycle_08) Сюда R --- веселый калькулятор.
+* [08. R --- веселый калькулятор](http://rpubs.com/boris_demeshev/r_cycle_08) 
 * [09. Панельные данные](http://rpubs.com/boris_demeshev/r_cycle_09)
 * [10. Дифференциальные уравнения](http://rpubs.com/boris_demeshev/r_cycle_10)
 * [11. Метод опорных векторов](http://rpubs.com/boris_demeshev/r_cycle_11)
@@ -25,6 +25,9 @@
 * [17. Метод максимального правдоподобия](http://rpubs.com/boris_demeshev/r_cycle_17)
 * [18. Преобразования данных](http://rpubs.com/boris_demeshev/r_cycle_18)
 * [19. Облачные вычисления с R](http://rpubs.com/boris_demeshev/r_cycle_19)
+* [20. Создание своего пакета R](http://rpubs.com/boris_demeshev/r_cycle_20)
+* [21. Байесовские VAR модели](http://rpubs.com/boris_demeshev/r_cycle_21)
+* [Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
 
 ### Установка R
 Важно! Устанавливайте R и R-studio в папку без русских букв! Особенно велик риск этой ошибки под windows с русским логином! Сделайте английский логин пока не поздно, но если уже поздно, то хотя бы ставьте программы в английские папки! Описание проблемы ["The R session had a fatal error"](http://support.rstudio.org/help/discussions/problems/3813-fatal-error)
@@ -53,9 +56,8 @@
 
 
 
-### Мои 5 копеек
-* R как калькулятор: [pdf](https://github.com/bdemeshev/pr201/raw/master/sem1_intro_R.pdf), [Rnw](https://github.com/bdemeshev/pr201/raw/master/sem1_intro_R.Rnw)
-* [Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная записи и другие проблемки
+
+
 
 ### R online
 * [OpenCPU: knitr](https://public.opencpu.org/ocpu/library/markdownapp/www/)
