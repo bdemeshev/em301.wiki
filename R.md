@@ -27,6 +27,7 @@
 * [19. Облачные вычисления с R](http://rpubs.com/boris_demeshev/r_cycle_19)
 * [20. Создание своего пакета R](http://rpubs.com/boris_demeshev/r_cycle_20)
 * [21. Байесовские VAR модели](http://rpubs.com/boris_demeshev/r_cycle_21)
+* [22. Случайный лес](http://rpubs.com/boris_demeshev/r_cycle_22)
 * [Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
 
 ### Установка R
