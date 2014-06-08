@@ -1,7 +1,7 @@
 СтRаница пRо R
 ==============
 
-### [Почему R?](http://r4stats.com/articles/popularity/) 
+### [Почему R?](http://r4stats.com/articles/popularity/) [Да кто его использует?](http://blog.revolutionanalytics.com/2014/05/companies-using-r-in-2014.html)
 Сегодня R - это лучший пакет для математической статистики и эконометрики в обозримой части Вселенной.
 
 ### Цикл маленьких заметок по R
