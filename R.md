@@ -1,10 +1,10 @@
-СтRаница пRо R
-==============
+# СтRаница пRо R
 
-### [Почему R?](http://r4stats.com/articles/popularity/) [Да кто его использует?](http://blog.revolutionanalytics.com/2014/05/companies-using-r-in-2014.html)
+
+## [Почему R?](http://r4stats.com/articles/popularity/) [Да кто его использует?](http://blog.revolutionanalytics.com/2014/05/companies-using-r-in-2014.html)
 Сегодня R - это лучший пакет для математической статистики и эконометрики в обозримой части Вселенной.
 
-### Цикл маленьких заметок по R
+## Цикл маленьких заметок по R
 
 * [01. Работа с качественными переменными](http://rpubs.com/boris_demeshev/r_cycle_01)
 * [02. Апельсины и простая регрессия](http://rpubs.com/boris_demeshev/r_cycle_02)
@@ -30,12 +30,40 @@
 * [22. Случайный лес](http://rpubs.com/boris_demeshev/r_cycle_22)
 * [Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
 
-### Установка R
-Важно! Устанавливайте R и R-studio в папку без русских букв! Особенно велик риск этой ошибки под windows с русским логином! Сделайте английский логин пока не поздно, но если уже поздно, то хотя бы ставьте программы в английские папки! Описание проблемы ["The R session had a fatal error"](http://support.rstudio.org/help/discussions/problems/3813-fatal-error)
-* [R project](http://www.r-project.org/), язык программирования ориентированный на статистику, эконометрику и т.д.
-* [R-studio](http://rstudio.org/), удобная графическая оболочка для R.
+## Установка связки R-R-studio-Latex
+
+### Примечания
+* На время установки R, R-studio, пакетов R, латеха рекомендуется отключить антивирус, если есть.
+* **Не используйте русские буквы и пробелы в именах файлов. Никогда, иначе можно навлечь гнев богов**. Особенно это касается пользователей Windows: под Windows бывает имя пользователя набрано кириллицей и тогда рабочий стол будет соответствовать папке `.../Маша/Desktop/`, что приведет к проблемам. Лично я рекомендую в такой ситуации перед установкой создать нового пользователя, `Masha` и перенести все ценные документы от пользователя `Маша` пользователю `Masha`. А про пользователя `Маша` забыть совсем. Если сменить пользователя на английского невозможно, то при установке **тщательно** следить, чтобы программы ставились в папки без русских букв.
+* Если в .Rnw файле появляется строка \SweaveOpts{concordance=TRUE}, то это строчку нужно удалить и вспомнить про пункт "В разделе Tools-Options-Sweave-Weave .Rnw files using... выбрать knitr".
+
+### Windows
+  * [Установить R](http://www.r-project.org/). 
+  * Установить [R-studio](http://www.rstudio.com/). 
+  * Установить [Miktex](http://miktex.org/). При установке установить опцию "load packages on the fly" на Yes. В 
+  * Установить [Texmaker](http://www.xm1math.net/texmaker/). 
+### Mac
+  * [Установить R](http://www.r-project.org/). 
+  * Установить [R-studio](http://www.rstudio.com/). 
+  * Установить [Mactex](http://tug.org/mactex/). 
+  * Установить [Texmaker](http://www.xm1math.net/texmaker/). 
+### Linux
+Пользователи Линукс настолько суровы, что справятся сами. Под Ubuntu: 
+* из командной строки ставим одним махом texlive, R и texmaker:
+    sudo apt-get install texlive-full r-base texmaker
+* Далее установить [R-studio](http://www.rstudio.com/)
+### Настройка
+  * Установить джентельменский набор пакетов: knitr, ggplot2, quantmod, erer, dplyr, reshape2 (Tools-Install packages). Если пакеты почему-то не желают ставится, то можно попробовать запустить просто R и там набрать `install.packages("knitr")` и т.д. Под Windows для установки пакетов может потребоваться запуск Rstudio от имени администратора (кликнуть правой кнопкой мыши, выбрать "Запуск от имени администратора").
+  * В разделе Tools-Options-Sweave-Weave .Rnw files using... выбрать knitr. 
+  * Перезапустить R-studio
+### Проверка.
+  * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw). Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
+  * Из R-studio открыть этот .Rnw файл.
+  * Если под Windows кириллические буквы не видны, то: File-Reopen with encoding. Поставить обе галки (Show all endodings, Set as default). Выбрать кодировку utf8. Нажать ОК. 
+  * Кликнуть compile pdf. Если всё было сделано верно, то через некоторое время получится pdf файл.
 
 ### Книжки по R, free
+* Алексей Шипунов [Наглядная статистика. Используем R](http://ashipunov.info/shipunov/school/books/rbook.pdf)
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
 * Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
 * [Cookbook for R](http://wiki.stdout.org/rcookbook/)
@@ -88,11 +116,4 @@
 * Rcurl - working with web pages
 * XML - working with xml
 * rjags - интеграция R с JAGS
-
-### Установка дополнительных пакетов для R
-* Убеждаемся, что есть Интернет
-* Запускаем R
-* Изнутри R ставим нужный пакет, `install.packages('name_of_package')` 
-
-В линуксе/на маке для установки пакетов лучше запускать R с правами администратора, `sudo R`
 
