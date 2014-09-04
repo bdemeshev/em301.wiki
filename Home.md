@@ -12,7 +12,7 @@
 
 ## Материалы ко всем семинарам:
 * [Отдельные сюжеты](raw/master/em301_theory.pdf). Разные сюжеты, на которые хотелось бы обратить внимание.
-* Текущие оценки [гр. 3108 и 311i]()
+* Текущие оценки [гр. 3108 и 311i](https://docs.google.com/spreadsheets/d/1R_pzi6ZuFjtp-HgirijQcWugoI48OO3FsvbRsNd08BU/pubhtml?gid=1860703175&single=true)
 
 ## Логи семинаров
 
