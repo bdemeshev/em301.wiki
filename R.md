@@ -42,20 +42,24 @@
   * Установить [R-studio](http://www.rstudio.com/). 
   * Установить [Miktex](http://miktex.org/). При установке установить опцию "load packages on the fly" на Yes. В 
   * Установить [Texmaker](http://www.xm1math.net/texmaker/). 
+
 ### Mac
   * [Установить R](http://www.r-project.org/). 
   * Установить [R-studio](http://www.rstudio.com/). 
   * Установить [Mactex](http://tug.org/mactex/). 
   * Установить [Texmaker](http://www.xm1math.net/texmaker/). 
+
 ### Linux
 Пользователи Линукс настолько суровы, что справятся сами. Под Ubuntu: 
 * из командной строки ставим одним махом texlive, R и texmaker:
     sudo apt-get install texlive-full r-base texmaker
 * Далее установить [R-studio](http://www.rstudio.com/)
+
 ### Настройка
   * Установить джентельменский набор пакетов: knitr, ggplot2, quantmod, erer, dplyr, reshape2 (Tools-Install packages). Если пакеты почему-то не желают ставится, то можно попробовать запустить просто R и там набрать `install.packages("knitr")` и т.д. Под Windows для установки пакетов может потребоваться запуск Rstudio от имени администратора (кликнуть правой кнопкой мыши, выбрать "Запуск от имени администратора").
   * В разделе Tools-Options-Sweave-Weave .Rnw files using... выбрать knitr. 
   * Перезапустить R-studio
+
 ### Проверка.
   * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw). Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
   * Из R-studio открыть этот .Rnw файл.
