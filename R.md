@@ -43,7 +43,7 @@
   * Установить [Miktex](http://miktex.org/). При установке установить опцию "load packages on the fly" на Yes. В 
   * Установить [Texmaker](http://www.xm1math.net/texmaker/). 
 
-### Mac
+#### Mac
   * [Установить R](http://www.r-project.org/). 
   * Установить [R-studio](http://www.rstudio.com/). 
   * Установить [Mactex](http://tug.org/mactex/). 
