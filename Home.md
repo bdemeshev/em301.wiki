@@ -4,15 +4,13 @@
 
 Жаль, что в вышке пока нет системы коротких названий курсов. Вот я заранее застолбил EM301. Раз на третьем курсе, значит 300, а раз самый важный курс --- значит 1. :)
 
+* Текущие оценки [гр. 3108 и 311i](https://docs.google.com/spreadsheets/d/1R_pzi6ZuFjtp-HgirijQcWugoI48OO3FsvbRsNd08BU/pubhtml?gid=1860703175&single=true)
+
 ## Компьютерное
 * [Наборы данных](wiki/Datasets)
 * [Про R](https://github.com/bdemeshev/em301/wiki/R)
 * [LaTeX](https://github.com/bdemeshev/pr201/wiki/latex_examples) 
 * [Весь используемый софт](wiki/Software)
-
-## Материалы ко всем семинарам:
-* [Отдельные сюжеты](raw/master/em301_theory.pdf). Разные сюжеты, на которые хотелось бы обратить внимание.
-* Текущие оценки [гр. 3108 и 311i](https://docs.google.com/spreadsheets/d/1R_pzi6ZuFjtp-HgirijQcWugoI48OO3FsvbRsNd08BU/pubhtml?gid=1860703175&single=true)
 
 ## Логи семинаров
 
@@ -21,7 +19,7 @@
 * Метод наименьших квадратов.
 * Оцениваем зависимость роста от веса, задача про два слитка, оцениваем температуру за окном.
 * Установить: R+R-studio+Latex. [Инструкция](https://github.com/bdemeshev/em301/wiki/R)
-* 311i: успели оценить модели в R, [скрипт 1]()
+* 311i: успели оценить модели в R, [скрипт 1](https://github.com/bdemeshev/em301/raw/master/2014/sem_01i_ols.R)
 
 ## Литература и ссылки
 
