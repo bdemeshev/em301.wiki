@@ -60,7 +60,7 @@
   * В разделе Tools-Options-Sweave-Weave .Rnw files using... выбрать knitr. 
   * Перезапустить R-studio
 
-#### Проверка.
+#### Проверка
   * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw). Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
   * Из R-studio открыть этот .Rnw файл.
   * Если под Windows кириллические буквы не видны, то: File-Reopen with encoding. Поставить обе галки (Show all endodings, Set as default). Выбрать кодировку utf8. Нажать ОК. 
@@ -101,23 +101,36 @@
 ## Видео
 * Видео-лекции курса Computing for Data Analysis: [неделя 1](http://www.youtube.com/playlist?list=PLjTlxb-wKvXNSDfcKPFH2gzHGyjpeCZmJ), [неделя 2](http://www.youtube.com/playlist?list=PLjTlxb-wKvXNnjUTX4C8IeIhPBjPkng6B), [неделя 3](http://www.youtube.com/playlist?list=PLjTlxb-wKvXOzI2h0F2_rYZHIXz8GWBop), [неделя 4](http://www.youtube.com/playlist?list=PLjTlxb-wKvXOdzysAE6qrEBN_aSBC0LZS). Сам курс доступен на [coursera.org](http://www.coursera.org)
 
-### Рекомендуемые дополнительные пакеты:
+### Джентельменский набор пакетов:
 * Графики:
     * vcd - мозаичный графики для таблиц сопряженности
-    * ggplot2 - улучшенные графики
-    * lattice - graphics
+    * ggplot2 - грамматика графиков, еще интересный пакет --- lattice
 * Интеграция с latex
     * knitr - грамотное программирование (комбинирование R и Latex, R и markdown, ...)
     * xtable - перевод таблиц и матриц в латех
-    * apsrtable - создание табличек для сравнения нескольких моделей
-* lmtest - дополнительные тесты для линейных моделей (Breusch-Pagan etc)
-* sandwich - HAC-оценки для ковариационной матрицы коэффициентов
-* plyr - data manipulation
-* RODBC, RMySQL - working with databases 
-* sqldf - working with databases
-* zoo - time series
-* Hmisc/rms - всякая мелочь
-* Rcurl - working with web pages
-* XML - working with xml
-* rjags - интеграция R с JAGS
+    * texreg - создание табличек для сравнения нескольких моделей
+* эконометрика
+    * lmtest - дополнительные тесты для линейных моделей (Breusch-Pagan etc)
+    * sandwich - HAC-оценки для ковариационной матрицы коэффициентов
+    * plm - панельные данные
+    * erer - подборка пакетов для эконометриста
+    * rugarch - множество варианто GARCH моделей
+* Манипуляции с данными:
+    * dplyr - data manipulation
+    * reshape2 - крокодилы бывают длинные и широкие
+    * xlsx - чтение/запись экселевских файлов (требуется установленная Java, под Windows версия Java (32/64 бита) должна совпадать с используемым, поэтому может потребовать вручную скачать 64 битную версию Java, если пакет выдает ошибку).
+* Парсить веб:
+    * RСurl - загружать странички
+    * RSelenium - управлять браузером
+    * XML - working with xml
+    * jsonlite - преобразовывать формат JSON
+    * quantmod - загрузка цен акций с гугла/yahoo и пр
+* приятные мелочи
+    * lubridate - удобная работа с датами
+    * stringr - удобная работа со строками
+
+Одна строчка чтобы поставить все пакет из R:
+```r
+install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest","sandwich","erer","dplyr","reshape2","xlsx","RCurl","RSelenium","XML","jsonlite","quantmod","lubridate","stringr"))
+```
 
