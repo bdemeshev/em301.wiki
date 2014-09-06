@@ -131,6 +131,8 @@
 
 Одна строчка чтобы поставить все пакет из R:
 ```r
-install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest","sandwich","erer","dplyr","reshape2","xlsx","RCurl","RSelenium","XML","jsonlite","quantmod","lubridate","stringr"))
+install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
+"sandwich","erer","dplyr","reshape2","xlsx","RCurl","RSelenium",
+"XML","jsonlite","quantmod","lubridate","stringr"))
 ```
 
