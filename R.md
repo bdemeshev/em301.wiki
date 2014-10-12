@@ -28,7 +28,7 @@
 * [20. Создание своего пакета R](http://rpubs.com/boris_demeshev/r_cycle_20)
 * [21. Байесовские VAR модели](http://rpubs.com/boris_demeshev/r_cycle_21)
 * [22. Случайный лес](http://rpubs.com/boris_demeshev/r_cycle_22)
-* [Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
+* [xx. Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
 
 ## Установка связки R-R-studio-Latex
 
@@ -84,6 +84,8 @@
 * [MLE in R](http://www.stat.umn.edu/geyer/5931/mle/mle.pdf): метод максимального правдоподобия
 * [Google R style guide](http://google-styleguide.googlecode.com/svn/trunk/google-r-style.html) - руководство по оформлению кода на R от Гугла
 * [Warning about warnings](http://www.r-bloggers.com/a-warning-about-warning/)
+* Рисование [карт](https://github.com/bdemeshev/em301/wiki/maps) (переделать в заметки цикла)
+* [Reproducible research](https://github.com/bdemeshev/em301/wiki/RR) (переделать в заметки цикла)
 
 ## Великолепные виньетки:
 * [vars](http://cran.r-project.org/web/packages/vars/vignettes/vars.pdf), вольный пересказ [по-русски](http://rpubs.com/rakhab/9941)
@@ -92,9 +94,6 @@
 * [plm](http://cran.r-project.org/web/packages/plm/vignettes/plm.pdf)
 * [ggmap](http://journal.r-project.org/archive/2013-1/kahle-wickham.pdf)
 * [vcd](http://cran.r-project.org/web/packages/vcd/vignettes/strucplot.pdf)
-
-* Рисование [карт](https://github.com/bdemeshev/em301/wiki/maps) (переделать в заметки цикла)
-* [Reproducible research](https://github.com/bdemeshev/em301/wiki/RR) (переделать в заметки цикла)
 
 
 
