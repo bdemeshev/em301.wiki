@@ -1,7 +1,7 @@
 # СтRаница пRо R
 
 
-## [Почему R?](http://r4stats.com/articles/popularity/) [Да кто его использует?](http://blog.revolutionanalytics.com/2014/05/companies-using-r-in-2014.html)
+## [Почему R?](http://r4stats.com/articles/popularity/) Да [кто его использует?](http://blog.revolutionanalytics.com/2014/05/companies-using-r-in-2014.html)
 Сегодня R - это лучший пакет для математической статистики и эконометрики в обозримой части Вселенной.
 
 ## Цикл маленьких заметок по R
@@ -84,6 +84,14 @@
 * [MLE in R](http://www.stat.umn.edu/geyer/5931/mle/mle.pdf): метод максимального правдоподобия
 * [Google R style guide](http://google-styleguide.googlecode.com/svn/trunk/google-r-style.html) - руководство по оформлению кода на R от Гугла
 * [Warning about warnings](http://www.r-bloggers.com/a-warning-about-warning/)
+
+## Великолепные виньетки:
+* [vars](http://cran.r-project.org/web/packages/vars/vignettes/vars.pdf), вольный пересказ [по-русски](http://rpubs.com/rakhab/9941)
+* [dplyr](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html) introduction
+* [sandwich](http://cran.r-project.org/web/packages/sandwich/vignettes/sandwich.pdf)
+* [plm](http://cran.r-project.org/web/packages/plm/vignettes/plm.pdf)
+* [ggmap](http://journal.r-project.org/archive/2013-1/kahle-wickham.pdf)
+* [vcd](http://cran.r-project.org/web/packages/vcd/vignettes/strucplot.pdf)
 
 * Рисование [карт](https://github.com/bdemeshev/em301/wiki/maps) (переделать в заметки цикла)
 * [Reproducible research](https://github.com/bdemeshev/em301/wiki/RR) (переделать в заметки цикла)
