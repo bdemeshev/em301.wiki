@@ -24,13 +24,10 @@
 
 #### Linux на примере Ubuntu
 * Установить R из командной строки:
-    
-    sudo apt-get install r-base
-
+`sudo apt-get install r-base`
 * Установить [R-studio](http://www.rstudio.com/)
 * Установить Latex (по желанию):
-    
-    sudo apt-get install texlive-full texmaker
+`sudo apt-get install texlive-full texmaker`
 
 #### Настройка
   * В разделе Tools-Options-Sweave-Weave .Rnw files using... выбрать knitr. 
