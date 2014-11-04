@@ -9,11 +9,12 @@
 #### Windows
   * [Установить R](http://www.r-project.org/). 
   * Установить [R-studio](http://www.rstudio.com/). 
-  * Установить [Miktex](http://miktex.org/) (по желанию). При установке включить опцию "load packages on the fly" на Yes.  
+  * Установить [Miktex](http://miktex.org/) (по желанию). 
   * Установить [Texmaker](http://www.xm1math.net/texmaker/) (по желанию). 
 
 ##### Примечания под Windows:
-* На время установки R, R-studio, пакетов R, латеха под Windows рекомендуется отключить антивирус.
+* На время установки R, R-studio, латеха под Windows рекомендуется отключить антивирус.
+* При установке `Miktex` включить опцию "load packages on the fly".  
 
 #### Mac
   * [Установить R](http://www.r-project.org/). 
@@ -23,9 +24,12 @@
 
 #### Linux на примере Ubuntu
 * Установить R из командной строки:
-    sudo apt-get install r-base 
+    
+    sudo apt-get install r-base
+
 * Установить [R-studio](http://www.rstudio.com/)
 * Установить Latex (по желанию):
+    
     sudo apt-get install texlive-full texmaker
 
 #### Настройка
