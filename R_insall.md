@@ -1,4 +1,4 @@
-## Установка связки R-R-studio-Latex
+## Установка R-R-studio и Latex (опционально)
 
 #### Windows
   * [Установить R](http://www.r-project.org/). 
