@@ -11,6 +11,7 @@
   * Установить [R-studio](http://www.rstudio.com/). 
   * Установить [Miktex](http://miktex.org/) (по желанию). При установке включить опцию "load packages on the fly" на Yes.  
   * Установить [Texmaker](http://www.xm1math.net/texmaker/) (по желанию). 
+
 ##### Примечания под Windows:
 * На время установки R, R-studio, пакетов R, латеха под Windows рекомендуется отключить антивирус.
 
