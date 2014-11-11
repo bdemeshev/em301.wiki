@@ -14,8 +14,9 @@
 
 ## Логи семинаров
 
-##### Семинар 9. 06 ноября 2014
+##### Семинар 9. 06 и 10 ноября 2014
 * Разбор кр 2, [скрипт с двумя подходами](https://github.com/bdemeshev/em301/raw/master/2014/kr_02/sol_04_kr_02.R) к решению задачи 4 
+* i-group: ограниченная и неограниченная модель: данные по [wages in USA](http://eu.wiley.com/legacy/wileychi/verbeek2ed/datasets.html), [R script](https://github.com/bdemeshev/em301/blob/master/2014/sem_restricted.R)
 
 ##### Зачетная неделя 30 октября 2014, нет занятий
 
