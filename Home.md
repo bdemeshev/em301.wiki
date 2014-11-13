@@ -14,6 +14,10 @@
 
 ## Логи семинаров
 
+##### Семинар 10. 13 и 17 ноября 2014
+* 3108: ограниченная и неограниченная модель, [скрипт](https://github.com/bdemeshev/em301/blob/master/2014/sem_restricted_b.R)
+* i: ограниченная и неограниченная модель, Кирилл Фурманов
+
 ##### Семинар 9. 06 и 10 ноября 2014
 * Разбор кр 2, [скрипт с двумя подходами](https://github.com/bdemeshev/em301/raw/master/2014/kr_02/sol_04_kr_02.R) к решению задачи 4 
 * i-group: ограниченная и неограниченная модель: данные по [wages in USA](http://eu.wiley.com/legacy/wileychi/verbeek2ed/datasets.html), [R script](https://github.com/bdemeshev/em301/blob/master/2014/sem_restricted.R)
