@@ -95,6 +95,8 @@
 * Неплохое объяснения [эффекта возвращения к среднему](http://avva.livejournal.com/2426970.html)
 * История regression fallacy --- Maddala, Intro to econometrics, p. ??
 * Breheney, [Ridge regression](http://web.as.uky.edu/statistics/users/pbreheny/764-F11/notes/9-1.pdf)
+* Гид по [прогнозированию рядов для чайников](http://people.duke.edu/~rnau/411fcst.htm)
+* Мелкие [ловушки с рядами в R](http://www.stat.pitt.edu/stoffer/tsa3/Rissues.htm)
 
 
 ### Форумы, где спросить совет...
