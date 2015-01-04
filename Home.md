@@ -14,8 +14,14 @@
 
 ## Логи семинаров
 
+##### Зачетная неделя. 26 декабря.
+* [Промежуточный экзамен](https://github.com/bdemeshev/em301/raw/master/2014/midterm/14_metrics_midterm.pdf) исследовательский поток
+
 ##### Семинар. 15 и 18 декабря 2014.
 * Контрольная работа: [i-поток](https://github.com/bdemeshev/em301/raw/master/2014/kr_03/kr_03i.pdf), [базовый поток](https://github.com/bdemeshev/em301/raw/master/2014/kr_03/kr_03b.pdf).
+
+
+
 
 ##### Семинар 10. 13 и 17 ноября 2014
 * 3108: ограниченная и неограниченная модель, [скрипт](https://github.com/bdemeshev/em301/blob/master/2014/sem_restricted_b.R)
