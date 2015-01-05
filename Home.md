@@ -5,6 +5,7 @@
 Жаль, что в вышке пока нет системы коротких названий курсов. Вот я заранее застолбил EM301. Раз на третьем курсе, значит 300, а раз самый важный курс --- значит 1. :)
 
 * Текущие оценки [гр. 3108 и 311i](https://docs.google.com/spreadsheets/d/1R_pzi6ZuFjtp-HgirijQcWugoI48OO3FsvbRsNd08BU/pubhtml?gid=1860703175&single=true), по возможности [видео этого года](http://www.youtube.com/playlist?list=PL1poMUvVlAqedW-3luoAK72YUoYoiv3g0)
+* [Подборка материалов](https://github.com/bdemeshev/em301/raw/master/metrics_exams/metrics_exams.pdf) (контрольные и немного теории)
 
 ## Компьютерное
 * [Наборы данных](wiki/Datasets)
