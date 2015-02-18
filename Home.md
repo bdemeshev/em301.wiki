@@ -6,7 +6,7 @@
 
 * Текущие оценки [гр. 3108 и 311i](https://docs.google.com/spreadsheets/d/1R_pzi6ZuFjtp-HgirijQcWugoI48OO3FsvbRsNd08BU/pubhtml?gid=1860703175&single=true), по возможности [видео этого года](http://www.youtube.com/playlist?list=PL1poMUvVlAqedW-3luoAK72YUoYoiv3g0)
 * [Подборка материалов](https://github.com/bdemeshev/em301/raw/master/metrics_exams/metrics_exams.pdf) (контрольные и немного теории)
-* [Конспект семинаров](https://github.com/bdemeshev/em301/raw/master/2014/ec301_Alex_notes.pdf) с дополнениями (автор: Александр Левкун)
+* [Конспект семинаров](https://github.com/bdemeshev/em301/raw/master/2014/ec301_Alex_notes.pdf) с дополнениями (автор: Александр Левкун). 
 
 ## Компьютерное
 * [Наборы данных](wiki/Datasets)
