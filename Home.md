@@ -16,6 +16,9 @@
 
 ## Логи семинаров
 
+##### Семинар. 12 марта 2015
+* [Метод главных компонент](http://bdemeshev.github.io/em301/2014/sem_files/sem_pca_1_base.html).
+
 ##### Семинар. 5 марта 2015
 * LASSO руками для трёх наблюдений
 * скрипт [LASSO в R](https://github.com/bdemeshev/em301/raw/master/2014/sem_lasso_b.R)
