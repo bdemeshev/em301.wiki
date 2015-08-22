@@ -125,6 +125,7 @@
     * rugarch - множество варианто GARCH моделей
 * Манипуляции с данными:
     * dplyr - data manipulation
+    * tidyr - первичная обработка сырых данных
     * reshape2 - крокодилы бывают длинные и широкие
     * xlsx - чтение/запись экселевских файлов (требуется установленная Java, под Windows версия Java (32/64 бита) должна совпадать с используемым, поэтому может потребовать вручную скачать 64 битную версию Java, если пакет выдает ошибку).
 * Парсить веб:
@@ -141,6 +142,5 @@
 ```r
 install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 "sandwich","erer","dplyr","reshape2","xlsx","RCurl","RSelenium",
-"XML","jsonlite","quantmod","lubridate","stringr"))
+"XML","jsonlite","quantmod","lubridate","stringr", "tidyr"))
 ```
-
