@@ -101,6 +101,7 @@
 
 
 ## R online
+* [datajoy](https://www.getdatajoy.com/) Он-лайн R и python
 * [OpenCPU: knitr](https://public.opencpu.org/ocpu/library/markdownapp/www/)
 * [http://pbil.univ-lyon1.fr/Rweb/](http://pbil.univ-lyon1.fr/Rweb/)
 * [Sage cloud](https://cloud.sagemath.com/)
