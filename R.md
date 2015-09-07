@@ -112,6 +112,7 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
     * plm - панельные данные
     * erer - подборка пакетов для эконометриста
     * rugarch - множество варианто GARCH моделей
+    * mfx - предельные эффекты в логит и прочих моделях
 * Манипуляции с данными:
     * dplyr - data manipulation
     * tidyr - первичная обработка сырых данных
