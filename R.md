@@ -43,7 +43,7 @@
   * Установите джентельменский набор пакетов выполнив команду:
 ```r
 install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
-"sandwich","erer","dplyr","reshape2","RCurl","RSelenium",
+"sandwich","erer","dplyr", "readxl", "reshape2","RCurl","RSelenium",
 "XML","jsonlite","quantmod","lubridate","stringr", "tidyr"))
 ```
 Если пакеты почему-то не желают ставится, то можно попробовать запустить просто R и там набрать `install.packages("knitr")` и т.д. Под Windows для установки пакетов может потребоваться запуск Rstudio от имени администратора (кликнуть правой кнопкой мыши, выбрать "Запуск от имени администратора").
@@ -116,7 +116,7 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
     * dplyr - data manipulation
     * tidyr - первичная обработка сырых данных
     * reshape2 - крокодилы бывают длинные и широкие
-    * xlsx - чтение/запись экселевских файлов (требуется установленная Java, под Windows версия Java (32/64 бита) должна совпадать с используемым, поэтому может потребовать вручную скачать 64 битную версию Java, если пакет выдает ошибку).
+    * readxl - чтение/запись экселевских файлов 
 * Парсить веб:
     * RСurl - загружать странички
     * RSelenium - управлять браузером
