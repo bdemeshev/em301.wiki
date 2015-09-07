@@ -39,9 +39,15 @@
 #### [Linux](R_install_linux)
 
 #### Настройка
-  * Установить джентельменский набор пакетов: knitr, ggplot2, quantmod, erer, dplyr, reshape2 (Tools-Install packages). Если пакеты почему-то не желают ставится, то можно попробовать запустить просто R и там набрать `install.packages("knitr")` и т.д. Под Windows для установки пакетов может потребоваться запуск Rstudio от имени администратора (кликнуть правой кнопкой мыши, выбрать "Запуск от имени администратора").
-  * В разделе Tools-Options-Sweave-Weave .Rnw files using... выбрать knitr. 
-  * Перезапустить R-studio
+  * Запустите `RStudio`. В разделе `Tools` --- `Global Options` --- `Sweave` --- "Weave .Rnw files using" выберите `knitr`.
+  * Установите джентельменский набор пакетов выполнив команду:
+```r
+install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
+"sandwich","erer","dplyr","reshape2","RCurl","RSelenium",
+"XML","jsonlite","quantmod","lubridate","stringr", "tidyr"))
+```
+Если пакеты почему-то не желают ставится, то можно попробовать запустить просто R и там набрать `install.packages("knitr")` и т.д. Под Windows для установки пакетов может потребоваться запуск Rstudio от имени администратора (кликнуть правой кнопкой мыши, выбрать "Запуск от имени администратора").
+  * Перезапустите R-studio
 
 #### Проверка
   * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw). Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
@@ -121,9 +127,3 @@
     * lubridate - удобная работа с датами
     * stringr - удобная работа со строками
 
-Одна строчка чтобы поставить все пакет из R:
-```r
-install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
-"sandwich","erer","dplyr","reshape2","xlsx","RCurl","RSelenium",
-"XML","jsonlite","quantmod","lubridate","stringr", "tidyr"))
-```
