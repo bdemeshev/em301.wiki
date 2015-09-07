@@ -88,12 +88,12 @@
 * [Reproducible research](https://github.com/bdemeshev/em301/wiki/RR) (переделать в заметки цикла)
 
 ## Великолепные виньетки:
-* [vars](http://cran.r-project.org/web/packages/vars/vignettes/vars.pdf), вольный пересказ [по-русски](http://rpubs.com/rakhab/9941)
-* [dplyr](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html) introduction
-* [sandwich](http://cran.r-project.org/web/packages/sandwich/vignettes/sandwich.pdf)
-* [plm](http://cran.r-project.org/web/packages/plm/vignettes/plm.pdf)
-* [ggmap](http://journal.r-project.org/archive/2013-1/kahle-wickham.pdf)
-* [vcd](http://cran.r-project.org/web/packages/vcd/vignettes/strucplot.pdf)
+* [vars](http://cran.r-project.org/web/packages/vars/vignettes/vars.pdf), векторные авторегрессии, есть вольный пересказ [по-русски](http://rpubs.com/rakhab/9941)
+* [dplyr](http://cran.rstudio.com/web/packages/dplyr/vignettes/introduction.html) манипуляции с данными
+* [sandwich](http://cran.r-project.org/web/packages/sandwich/vignettes/sandwich.pdf) борьба с гетероскедастичностью и заклинания HC0, HC1, HC2, ...
+* [plm](http://cran.r-project.org/web/packages/plm/vignettes/plm.pdf) панельные модели в R 
+* [ggmap](http://journal.r-project.org/archive/2013-1/kahle-wickham.pdf) рисуем карты
+* [vcd](http://cran.r-project.org/web/packages/vcd/vignettes/strucplot.pdf) полезные графики для качественных переменных
 
 
 
