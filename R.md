@@ -50,7 +50,7 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
   * Перезапустите R-studio
 
 #### Проверка
-  * Скачать данный [демо-файл .Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw). Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
+  * Скачать данный [rnw_simple_demo.Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw). Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
   * Из R-studio открыть этот .Rnw файл.
   * Если под Windows кириллические буквы не видны, то: File-Reopen with encoding. Поставить обе галки (Show all endodings, Set as default). Выбрать кодировку utf8. Нажать ОК. 
   * Кликнуть compile pdf. Если всё было сделано верно, то через некоторое время получится pdf файл.
