@@ -127,4 +127,5 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 * приятные мелочи
     * lubridate - удобная работа с датами
     * stringr - удобная работа со строками
+    * readr - стандартизация чтения стандартных файлов
 
