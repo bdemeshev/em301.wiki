@@ -5,8 +5,6 @@
 3. Установите [RStudio](http://www.rstudio.com/products/rstudio/download/).
 4. Установите [Texlive](https://www.tug.org/texlive/). Это займет прилично времени, латех большой.
 5. Установите [Texmaker](http://www.xm1math.net/texmaker/).
-6. Запустите `RStudio`. В разделе `Tools` --- `Global Options` --- `Sweave` --- "Weave .Rnw files using" выбрать `knitr`.
-7. Установить все необходимые пакеты выполнив команду:
 
 
 ###### Примечания под Windows:
