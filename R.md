@@ -74,6 +74,7 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 * [Warning about warnings](http://www.r-bloggers.com/a-warning-about-warning/)
 * Рисование [карт](https://github.com/bdemeshev/em301/wiki/maps) (переделать в заметки цикла)
 * [Reproducible research](https://github.com/bdemeshev/em301/wiki/RR) (переделать в заметки цикла)
+* Gaston Sanchez, [Handling and Processing Strings in R](http://gastonsanchez.com/Handling_and_Processing_Strings_in_R.pdf)
 
 ## Великолепные виньетки:
 * [vars](http://cran.r-project.org/web/packages/vars/vignettes/vars.pdf), векторные авторегрессии, есть вольный пересказ [по-русски](http://rpubs.com/rakhab/9941)
