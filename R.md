@@ -4,9 +4,6 @@
 ## [Почему R?](http://r4stats.com/articles/popularity/) Да [кто его использует?](http://blog.revolutionanalytics.com/2014/05/companies-using-r-in-2014.html)
 Сегодня R - это лучший пакет для математической статистики и эконометрики в обозримой части Вселенной.
 
-## [Цикл маленьких заметок по R](http://bdemeshev.github.io/r_cycle/)
-* [xx. Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
-
 ## Установка связки R-R-studio-Latex
 
 #### [Windows](R_install_win)
@@ -32,6 +29,9 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
   * Если под Windows кириллические буквы не видны, то: File-Reopen with encoding. Поставить обе галки (Show all endodings, Set as default). Выбрать кодировку utf8. Нажать ОК. 
   * Кликнуть compile pdf. Если всё было сделано верно, то через некоторое время получится pdf файл.
 
+## [Цикл маленьких заметок по R](http://bdemeshev.github.io/r_cycle/)
+* [xx. Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
+
 ## Книжки по R, free
 * Алексей Шипунов [Наглядная статистика. Используем R](http://ashipunov.info/shipunov/school/books/rbook.pdf)
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
@@ -41,6 +41,7 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 * [Introduction to R](http://cran.r-project.org/doc/manuals/R-intro.pdf), Введение с официального сайта
 
 ## Отдельные аспекты R
+* Шикарные [шпаргалки от Rstudio](https://www.rstudio.com/resources/cheatsheets/)
 * Примеры анализа данных в R, stata, spss, mplus: [Digital Research](http://www.ats.ucla.edu/stat/dae/)
 * [Matlab/R Reference](http://www.math.umaine.edu/~hiebeler/comp/matlabR.pdf), David Hiebeler: соответствие команд R и matlab. 
 * [Exploring data, R-Stata](http://dss.princeton.edu/training/RStata.pdf): загрузка и первичный анализ данных, соответствие команд в R и Stata   
