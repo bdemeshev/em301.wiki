@@ -41,7 +41,7 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 * [Introduction to R](http://cran.r-project.org/doc/manuals/R-intro.pdf), Введение с официального сайта
 
 ## Отдельные аспекты R
-* Шикарные [шпаргалки от Rstudio](https://www.rstudio.com/resources/cheatsheets/)
+* Шикарные [**шпаргалки от Rstudio**](https://www.rstudio.com/resources/cheatsheets/)
 * Примеры анализа данных в R, stata, spss, mplus: [Digital Research](http://www.ats.ucla.edu/stat/dae/)
 * [Matlab/R Reference](http://www.math.umaine.edu/~hiebeler/comp/matlabR.pdf), David Hiebeler: соответствие команд R и matlab. 
 * [Exploring data, R-Stata](http://dss.princeton.edu/training/RStata.pdf): загрузка и первичный анализ данных, соответствие команд в R и Stata   
