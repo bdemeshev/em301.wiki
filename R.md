@@ -106,11 +106,18 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
     * readxl - чтение/запись экселевских файлов 
     * readr - стандартизация чтения csv файлов
     * heaven - чтение SAS/SPSS/STATA файлов 
+    * quantmod - загрузка цен акций с гугла/yahoo и пр
+    * rusquant - довесок к quantmod для чтения данных с московской биржи, ставим: `devtools::install_github("rforge/rusquant/pkg")`
+    * Quandl - загрузка данных из quandl
+    * WDI - загрузка данных Мирового банка
 * Парсить веб:
     * RСurl - загружать странички
     * RSelenium - управлять браузером
     * XML - работа с XML форматом
     * jsonlite - преобразовывать формат JSON
-    * quantmod - загрузка цен акций с гугла/yahoo и пр
+* Разработка пакетов
+    * devtools - удобства при разработке
+    * testthat - тестирование
+    * roxygen2 - документирование
 
  
