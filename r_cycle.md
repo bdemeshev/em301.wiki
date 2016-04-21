@@ -1,1 +1,1 @@
-Тут пусто, может [здесь](https://github.com/bdemeshev/em301/wiki/R) найдется? :)
+Тут пусто, может [здесь](http://bdemeshev.github.io/r_cycle/) найдется? :)
