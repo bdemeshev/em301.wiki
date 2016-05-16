@@ -36,6 +36,8 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 ## Книжки по R: free или не free :)
 * Алексей Шипунов [Наглядная статистика. Используем R](http://ashipunov.info/shipunov/school/books/rbook.pdf)
 * Роберт Кабаков [R в действии](http://www.ievbras.ru/ecostat/Kiril/R/Biblio/R_rus/Kabacoff2014ru.pdf)
+* Мастицкий, Шитиков [Анализ и визуализация данных с помощью R](http://www.ievbras.ru/ecostat/Kiril/R/Mastitsky%20and%20Shitikov%202014.pdf)
+* Василенко Є.С, [Обробка геологiчної iнформацiї з використанням програмного середовища R](https://www.dropbox.com/sh/gaxtktwbxyuu1ss/AAAb2XW0kquoxfLryf2aYeQZa?dl=0)
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
 * Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
 * [Cookbook for R](http://wiki.stdout.org/rcookbook/)
