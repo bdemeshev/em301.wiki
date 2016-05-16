@@ -16,9 +16,9 @@
   * Запустите `RStudio`. В разделе `Tools` --- `Global Options` --- `Sweave` --- "Weave .Rnw files using" выберите `knitr`.
   * Установите джентельменский набор пакетов выполнив команду:
 ```r
-install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
-"sandwich","erer","dplyr", "readxl", "reshape2","RCurl","RSelenium",
-"XML","jsonlite","quantmod","lubridate","stringr", "tidyr"))
+install.packages(c("vcd", "ggplot2", "knitr", "xtable", "texreg", "lmtest",
+"sandwich", "erer", "dplyr", "readxl", "reshape2", "RCurl", "RSelenium",
+"XML", "jsonlite", "quantmod", "lubridate", "stringr", "tidyr"))
 ```
 Бегущие красные надписи не означают ошибок, признаком ошибки является только явное сообщение `Error`. Если пакеты почему-то не желают ставится, то можно попробовать запустить просто R и там набрать `install.packages(...)`. Под Windows для установки пакетов может потребоваться запуск Rstudio от имени администратора (кликнуть правой кнопкой мыши, выбрать "Запуск от имени администратора").
   * Перезапустите R-studio
@@ -31,7 +31,7 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
   * Кликнуть compile pdf. Если всё было сделано верно, то через некоторое время получится pdf файл.
 
 
-## Книжки и крупные ресурсы по R: free или не free :)
+## Ресурсы по R: русские :)
 * Алексей Шипунов [Наглядная статистика. Используем R](http://ashipunov.info/shipunov/school/books/rbook.pdf)
 * Роберт Кабаков [R в действии](http://www.ievbras.ru/ecostat/Kiril/R/Biblio/R_rus/Kabacoff2014ru.pdf)
 * Мастицкий, Шитиков [Анализ и визуализация данных с помощью R](http://www.ievbras.ru/ecostat/Kiril/R/Mastitsky%20and%20Shitikov%202014.pdf)
@@ -41,6 +41,9 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 * Зарядов И.С. [Введение в R: часть 2](http://www.ievbras.ru/ecostat/Kiril/R/Biblio/R_rus/%c7%e0%f0%ff%e4%ee%e2%20%f7%e0%f1%f2%fc_2.pdf)
 * Борис Демешев [Цикл маленьких заметок по R](http://bdemeshev.github.io/r_cycle/)
 * Василенко Є.С, [Обробка геологiчної iнформацiї з використанням програмного середовища R](https://www.dropbox.com/sh/gaxtktwbxyuu1ss/AAAb2XW0kquoxfLryf2aYeQZa?dl=0)
+
+
+## Ресурсы по R: английские :)
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
 * Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
 * [Cookbook for R](http://wiki.stdout.org/rcookbook/)
