@@ -33,8 +33,9 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 ## [Цикл маленьких заметок по R](http://bdemeshev.github.io/r_cycle/)
 * [xx. Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
 
-## Книжки по R, free
+## Книжки по R: free или не free :)
 * Алексей Шипунов [Наглядная статистика. Используем R](http://ashipunov.info/shipunov/school/books/rbook.pdf)
+* Роберт Кабаков [R в действии](http://www.ievbras.ru/ecostat/Kiril/R/Biblio/R_rus/Kabacoff2014ru.pdf)
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
 * Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
 * [Cookbook for R](http://wiki.stdout.org/rcookbook/)
