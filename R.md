@@ -30,13 +30,16 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
   * Если под Windows кириллические буквы не видны, то: File-Reopen with encoding. Поставить обе галки (Show all endodings, Set as default). Выбрать кодировку utf8. Нажать ОК. 
   * Кликнуть compile pdf. Если всё было сделано верно, то через некоторое время получится pdf файл.
 
-## [Цикл маленьких заметок по R](http://bdemeshev.github.io/r_cycle/)
-* [xx. Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки
 
-## Книжки по R: free или не free :)
+## Книжки и крупные ресурсы по R: free или не free :)
 * Алексей Шипунов [Наглядная статистика. Используем R](http://ashipunov.info/shipunov/school/books/rbook.pdf)
 * Роберт Кабаков [R в действии](http://www.ievbras.ru/ecostat/Kiril/R/Biblio/R_rus/Kabacoff2014ru.pdf)
 * Мастицкий, Шитиков [Анализ и визуализация данных с помощью R](http://www.ievbras.ru/ecostat/Kiril/R/Mastitsky%20and%20Shitikov%202014.pdf)
+* Шитиков В.К., Розенберг Г.С. [Рандомизация и бутстреп](http://www.ievbras.ru/ecostat/Kiril/Article/A32/Starb.pdf)
+* Венэбльз, Смит [Введение в R](http://www.ievbras.ru/ecostat/Kiril/R/Biblio/R_rus/Venables%20%c2%e2%e5%e4%e5%ed%e8%e5%20%e2%20R.pdf)
+* Зарядов И.С. [Введение в R: часть 1](http://www.ievbras.ru/ecostat/Kiril/R/Biblio/R_rus/%c7%e0%f0%ff%e4%ee%e2%20%f7%e0%f1%f2%fc_1.pdf)
+* Зарядов И.С. [Введение в R: часть 2](http://www.ievbras.ru/ecostat/Kiril/R/Biblio/R_rus/%c7%e0%f0%ff%e4%ee%e2%20%f7%e0%f1%f2%fc_2.pdf)
+* Борис Демешев [Цикл маленьких заметок по R](http://bdemeshev.github.io/r_cycle/)
 * Василенко Є.С, [Обробка геологiчної iнформацiї з використанням програмного середовища R](https://www.dropbox.com/sh/gaxtktwbxyuu1ss/AAAb2XW0kquoxfLryf2aYeQZa?dl=0)
 * Rob Kabacoff, [Quick R](http://www.statmethods.net/)
 * Farnsworth, [Econometrics in R](http://cran.r-project.org/doc/contrib/Farnsworth-EconometricsInR.pdf)
@@ -57,6 +60,7 @@ install.packages(c("vcd","ggplot2","knitr","xtable","texreg","lmtest",
 * Рисование [карт](https://github.com/bdemeshev/em301/wiki/maps) (переделать в заметки цикла)
 * [Reproducible research](https://github.com/bdemeshev/em301/wiki/RR) (переделать в заметки цикла)
 * Gaston Sanchez, [Handling and Processing Strings in R](http://gastonsanchez.com/Handling_and_Processing_Strings_in_R.pdf)
+* [xx. Мелочи жизни](https://github.com/bdemeshev/em301/wiki/little_tricks): русская кодировка, научная запись и другие проблемки (переделать в заметки цикла)
 
 ## Великолепные виньетки:
 * [vars](http://cran.r-project.org/web/packages/vars/vignettes/vars.pdf), векторные авторегрессии, есть вольный пересказ [по-русски](http://rpubs.com/rakhab/9941)
