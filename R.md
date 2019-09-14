@@ -4,32 +4,7 @@
 ## [Почему R?](http://r4stats.com/articles/popularity/) Да [кто его использует?](http://blog.revolutionanalytics.com/2014/05/companies-using-r-in-2014.html)
 Сегодня R - это лучший пакет для математической статистики и эконометрики в обозримой части Вселенной.
 
-## Установка связки R-R-studio-Latex
-
-#### [Windows](R_install_win)
-
-#### [Macos](R_install_mac)
-
-#### [Linux](R_install_linux)
-
-#### Настройка
-  * Запустите `RStudio`. В разделе `Tools` --- `Global Options` --- `Sweave` --- "Weave .Rnw files using" выберите `knitr`.
-  * Установите джентельменский набор пакетов выполнив команду:
-```r
-install.packages(c("vcd", "ggplot2", "knitr", "xtable", "texreg", "lmtest",
-"sandwich", "erer", "dplyr", "readxl", "reshape2", "RCurl", "RSelenium",
-"XML", "jsonlite", "quantmod", "lubridate", "stringr", "tidyr"))
-```
-Бегущие красные надписи не означают ошибок, признаком ошибки является только явное сообщение `Error`. Если пакеты почему-то не желают ставится, то можно попробовать запустить просто R и там набрать `install.packages(...)`. Под Windows для установки пакетов может потребоваться запуск Rstudio от имени администратора (кликнуть правой кнопкой мыши, выбрать "Запуск от имени администратора").
-  * Перезапустите R-studio
-  * Если хочется увидеть сообщения об ошибках на английском языке, то поможет `Sys.setenv(LANG = "en")`
-
-#### Проверка
-  * Скачать данный [rnw_simple_demo.Rnw](https://github.com/bdemeshev/em301/raw/master/2013/sem_01_rnw_demo/rnw_simple_demo.Rnw). Для этого кликнуть по нему правой кнопкой мышки, "сохранить как".
-  * Из R-studio открыть этот .Rnw файл.
-  * Если под Windows кириллические буквы не видны, то: File-Reopen with encoding. Поставить обе галки (Show all endodings, Set as default). Выбрать кодировку utf8. Нажать ОК. 
-  * Кликнуть compile pdf. Если всё было сделано верно, то через некоторое время получится pdf файл.
-
+## Установка связки [R-Rstudio](https://bdemeshev.github.io/installation/r/R_installation.html)
 
 ## Ресурсы по R: русские :)
 * Алексей Шипунов [Наглядная статистика. Используем R](http://ashipunov.info/shipunov/school/books/rbook.pdf)
